@@ -1,42 +1,37 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- ============================================================
-       META & SEO
-  ============================================================ -->
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
 
-  <!-- Primary SEO -->
-  <title>Saravanan | Lead IAM Engineer | PingIdentity &amp; SSO/MFA Specialist</title>
+  <title>Saravanan Mani | Lead IAM Engineer | PingIdentity & SSO/MFA Specialist</title>
   <meta name="description"
-    content="Portfolio of Saravanan, a Lead Identity and Access Management (IAM) Engineer with 18+ years of IT experience. Expert in PingFederate, PingAccess, SSO, MFA, OAuth2, OIDC, SAML, and Zero Trust Security." />
-  <!-- 10 Target Keywords embedded in meta -->
+    content="Portfolio of Saravanan Mani, a Lead Identity and Access Management (IAM) Engineer with 18+ years IT experience. Expert in PingFederate, PingIdentity, SSO, MFA, OAuth2, OIDC, SAML, and Zero Trust Security." />
   <meta name="keywords"
     content="Identity and Access Management, IAM Engineer, PingFederate, PingIdentity, Single Sign-On SSO, Multi-Factor Authentication MFA, OAuth2 OIDC SAML, Cybersecurity Consultant, Zero Trust Security, CIAM Workforce IAM" />
-  <meta name="author" content="Saravanan" />
+  <meta name="author" content="Saravanan Dharmapuri Mani" />
   <meta name="robots" content="index, follow" />
+  <meta name="googlebot" content="index, follow" />
+  <meta name="bingbot" content="index, follow" />
+  <link rel="canonical" href="https://dmsaravanan1983.github.io" />
 
-  <!-- Open Graph (LinkedIn / Facebook sharing) -->
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Saravanan | Lead IAM Engineer | PingIdentity Specialist" />
+  <meta property="og:title" content="Saravanan Mani | Lead IAM Engineer | PingIdentity Specialist" />
   <meta property="og:description"
     content="18+ years in IT, 9+ years in IAM. Expert in PingFederate, SSO, MFA, SAML, OAuth2, OIDC — delivering secure identity solutions for enterprises." />
   <meta property="og:image" content="photo/passport_Saravanan_new.png" />
   <meta property="og:url" content="https://dmsaravanan1983.github.io" />
+  <meta property="og:site_name" content="Saravanan Mani Portfolio" />
+  <meta property="og:locale" content="en_US" />
 
-  <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Saravanan | Lead IAM Engineer" />
+  <meta name="twitter:title" content="Saravanan Mani | Lead IAM Engineer" />
   <meta name="twitter:description"
     content="Lead Identity and Access Management Engineer specializing in PingIdentity, SSO, MFA, and Zero Trust Security." />
   <meta name="twitter:image" content="photo/passport_Saravanan_new.png" />
+  <meta name="twitter:creator" content="@saravanandm" />
 
-  <!-- Canonical -->
-  <link rel="canonical" href="https://dmsaravanan1983.github.io" />
-
-  <!-- Structured Data — Person Schema -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -62,53 +57,43 @@
       "OAuth2",
       "SAML",
       "OIDC",
-      "Zero Trust Security"
+      "Zero Trust Security",
+      "CIAM",
+      "Cybersecurity"
     ]
   }
   </script>
 
-  <!-- Fonts (downloaded locally — no CDN dependency) -->
   <link rel="stylesheet" href="assets/fonts/fonts.css" />
-
-  <!-- Font Awesome 6 Free (downloaded locally — no CDN dependency) -->
   <link rel="stylesheet" href="assets/fontawesome/css/all.min.css" />
 
   <style>
-    /* ============================================================
-       CSS CUSTOM PROPERTIES
-    ============================================================ */
     :root {
-      /* Blue Pastel Hues — soft sky & periwinkle on a cool eggshell base */
-      --clr-bg:          #f6f9fc;  /* cool eggshell page background */
-      --clr-bg-alt:      #e9f1f9;  /* light sky-blue sections */
-      --clr-bg-card:     #ffffff;  /* cards */
+      --clr-bg:          #f6f9fc;
+      --clr-bg-alt:      #e9f1f9;
+      --clr-bg-card:     #ffffff;
       --clr-surface:     #ffffff;
-      --clr-accent:      #7fa8d4;  /* pastel sky blue (primary accent) */
-      --clr-accent-dark: #6191c4;  /* deeper blue for hover */
-      --clr-on-accent:   #ffffff;  /* text/icons on accent fills */
+      --clr-accent:      #7fa8d4;
+      --clr-accent-dark: #6191c4;
+      --clr-on-accent:   #ffffff;
       --clr-accent-glow: rgba(127,168,212,.32);
-      --clr-mint:        #b7d8d4;  /* gentle mint */
-      --clr-periwinkle:  #b6c4ec;  /* soft periwinkle */
-      --clr-text:        #46515e;  /* body text (cool slate) */
-      --clr-text-muted:  #7a8694;  /* secondary text */
-      --clr-white:       #2c3540;  /* headings (kept name for minimal churn) */
+      --clr-mint:        #b7d8d4;
+      --clr-periwinkle:  #b6c4ec;
+      --clr-text:        #46515e;
+      --clr-text-muted:  #7a8694;
+      --clr-white:       #2c3540;
       --clr-border:      rgba(127,168,212,.32);
       --ff-base:         'Plus Jakarta Sans', sans-serif;
       --radius:          12px;
       --radius-sm:       8px;
       --transition:      .3s ease;
-      --shadow-card:     0 4px 24px rgba(0,0,0,.4);
+      --shadow-card:     0 4px 24px rgba(0,0,0,.08);
       --shadow-glow:     0 0 24px rgba(127,168,212,.35);
       --max-width:       1200px;
     }
 
-    /* ============================================================
-       RESET & BASE
-    ============================================================ */
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
     html { scroll-behavior: smooth; font-size: 16px; }
-
     body {
       font-family: var(--ff-base);
       background: var(--clr-bg);
@@ -117,242 +102,110 @@
       overflow-x: hidden;
     }
 
-    /* Accessibility: skip link */
     .skip-link {
-      position: absolute;
-      top: -100%;
-      left: 1rem;
-      background: var(--clr-accent);
-      color: var(--clr-on-accent);
-      padding: .5rem 1rem;
-      border-radius: var(--radius-sm);
-      font-weight: 700;
-      z-index: 9999;
-      transition: top var(--transition);
+      position: absolute; top: -100%; left: 1rem;
+      background: var(--clr-accent); color: var(--clr-on-accent);
+      padding: .5rem 1rem; border-radius: var(--radius-sm);
+      font-weight: 700; z-index: 9999; transition: top var(--transition);
     }
-    .skip-link:focus { top: 1rem; }
+    .skip-link:focus { top: 1rem; outline: 3px solid var(--clr-white); outline-offset: 2px; }
 
     img { max-width: 100%; display: block; }
     a { text-decoration: none; color: inherit; }
     ul { list-style: none; }
 
-    /* Reduced motion */
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after {
         animation-duration: .01ms !important;
         transition-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
       }
+      html { scroll-behavior: auto; }
     }
 
-    /* ============================================================
-       UTILITIES
-    ============================================================ */
-    .container {
-      width: min(var(--max-width), 100% - 2rem);
-      margin-inline: auto;
-    }
-
+    .container { width: min(var(--max-width), 100% - 2rem); margin-inline: auto; }
     .section-padding { padding: 5rem 0; }
-
     .section-title {
       font-size: clamp(1.75rem, 4vw, 2.5rem);
-      font-weight: 800;
-      color: var(--clr-white);
-      margin-bottom: .5rem;
+      font-weight: 800; color: var(--clr-white); margin-bottom: .5rem;
     }
-
     .section-title span { color: var(--clr-accent); }
-
-    .section-subtitle {
-      color: var(--clr-text-muted);
-      font-size: 1rem;
-      margin-bottom: 3rem;
-    }
-
+    .section-subtitle { color: var(--clr-text-muted); font-size: 1rem; margin-bottom: 3rem; }
     .section-header { margin-bottom: 3rem; }
-
     .tag {
-      display: inline-block;
-      background: rgba(127,168,212,.12);
-      color: var(--clr-accent);
-      border: 1px solid var(--clr-border);
-      border-radius: 999px;
-      padding: .2rem .75rem;
-      font-size: .75rem;
-      font-weight: 600;
-      letter-spacing: .04em;
+      display: inline-block; background: rgba(127,168,212,.12);
+      color: var(--clr-accent); border: 1px solid var(--clr-border);
+      border-radius: 999px; padding: .2rem .75rem;
+      font-size: .75rem; font-weight: 600; letter-spacing: .04em;
     }
 
-    /* Scroll-reveal base */
-    .reveal {
-      opacity: 0;
-      transform: translateY(30px);
-      transition: opacity .6s ease, transform .6s ease;
-    }
-    .reveal.visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
+    .reveal { opacity: 0; transform: translateY(30px); transition: opacity .6s ease, transform .6s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
 
-    /* ============================================================
-       NAVIGATION
-    ============================================================ */
+    .stagger-children > *:nth-child(1) { transition-delay: 0ms; }
+    .stagger-children > *:nth-child(2) { transition-delay: 100ms; }
+    .stagger-children > *:nth-child(3) { transition-delay: 200ms; }
+    .stagger-children > *:nth-child(4) { transition-delay: 300ms; }
+    .stagger-children > *:nth-child(5) { transition-delay: 400ms; }
+    .stagger-children > *:nth-child(6) { transition-delay: 500ms; }
+
+    /* NAVIGATION */
     #navbar {
-      position: fixed;
-      top: 0;
-      left: 0;
-      width: 100%;
-      z-index: 1000;
-      background: rgba(246,249,252,.85);
-      backdrop-filter: blur(12px);
+      position: fixed; top: 0; left: 0; width: 100%; z-index: 1000;
+      background: rgba(246,249,252,.85); backdrop-filter: blur(12px);
       -webkit-backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--clr-border);
       transition: transform var(--transition), background var(--transition);
     }
-
     #navbar.hidden { transform: translateY(-100%); }
-
-    .nav-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 1rem 0;
-    }
-
-    /* Logo */
-    .nav-logo {
-      font-size: 1.5rem;
-      font-weight: 800;
-      color: var(--clr-white);
-      letter-spacing: -.02em;
-    }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; padding: 1rem 0; }
+    .nav-logo { font-size: 1.5rem; font-weight: 800; color: var(--clr-white); letter-spacing: -.02em; }
     .nav-logo span { color: var(--clr-accent); }
-
-    /* Desktop links */
-    .nav-links {
-      display: flex;
-      gap: 2rem;
-      align-items: center;
-    }
-
+    .nav-links { display: flex; gap: 2rem; align-items: center; }
     .nav-links a {
-      font-size: .9rem;
-      font-weight: 500;
-      color: var(--clr-text-muted);
-      transition: color var(--transition);
-      position: relative;
-      padding-bottom: 2px;
+      font-size: .9rem; font-weight: 500; color: var(--clr-text-muted);
+      transition: color var(--transition); position: relative; padding-bottom: 2px;
     }
     .nav-links a::after {
-      content: '';
-      position: absolute;
-      bottom: 0; left: 0;
-      width: 0; height: 2px;
-      background: var(--clr-accent);
-      transition: width var(--transition);
+      content: ''; position: absolute; bottom: 0; left: 0;
+      width: 0; height: 2px; background: var(--clr-accent); transition: width var(--transition);
     }
-    .nav-links a:hover,
-    .nav-links a.active { color: var(--clr-accent); }
-    .nav-links a:hover::after,
-    .nav-links a.active::after { width: 100%; }
-
-    /* Hamburger */
-    .hamburger {
-      display: none;
-      flex-direction: column;
-      gap: 5px;
-      cursor: pointer;
-      padding: 4px;
-      background: none;
-      border: none;
-      aria-label: "Toggle menu";
-    }
-    .hamburger span {
-      display: block;
-      width: 24px; height: 2px;
-      background: var(--clr-text);
-      border-radius: 2px;
-      transition: transform var(--transition), opacity var(--transition);
-    }
+    .nav-links a:hover, .nav-links a:focus, .nav-links a.active { color: var(--clr-accent); }
+    .nav-links a:hover::after, .nav-links a:focus::after, .nav-links a.active::after { width: 100%; }
+    .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 4px; background: none; border: none; }
+    .hamburger span { display: block; width: 24px; height: 2px; background: var(--clr-text); border-radius: 2px; transition: transform var(--transition), opacity var(--transition); }
     .hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
     .hamburger.open span:nth-child(2) { opacity: 0; }
     .hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
-
-    /* Mobile menu */
     .mobile-menu {
-      display: none;
-      position: fixed;
-      inset: 0;
-      background: var(--clr-bg);
-      z-index: 999;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      gap: 2.5rem;
+      display: none; position: fixed; inset: 0; background: var(--clr-bg); z-index: 999;
+      flex-direction: column; align-items: center; justify-content: center; gap: 2.5rem;
     }
     .mobile-menu.open { display: flex; }
-    .mobile-menu a {
-      font-size: 1.5rem;
-      font-weight: 700;
-      color: var(--clr-text);
-      transition: color var(--transition);
-    }
+    .mobile-menu a { font-size: 1.5rem; font-weight: 700; color: var(--clr-text); transition: color var(--transition); }
     .mobile-menu a:hover { color: var(--clr-accent); }
+    @media (max-width: 768px) { .nav-links { display: none; } .hamburger { display: flex; } }
 
-    @media (max-width: 768px) {
-      .nav-links { display: none; }
-      .hamburger { display: flex; }
-    }
-
-    /* ============================================================
-       BUTTONS
-    ============================================================ */
+    /* BUTTONS */
     .btn {
-      display: inline-flex;
-      align-items: center;
-      gap: .5rem;
-      padding: .75rem 1.75rem;
-      border-radius: var(--radius-sm);
-      font-family: var(--ff-base);
-      font-size: .95rem;
-      font-weight: 600;
-      cursor: pointer;
-      border: 2px solid transparent;
-      transition: transform var(--transition), box-shadow var(--transition),
-                  background var(--transition), color var(--transition);
+      display: inline-flex; align-items: center; gap: .5rem;
+      padding: .75rem 1.75rem; border-radius: var(--radius-sm);
+      font-family: var(--ff-base); font-size: .95rem; font-weight: 600;
+      cursor: pointer; border: 2px solid transparent;
+      transition: transform var(--transition), box-shadow var(--transition), background var(--transition), color var(--transition);
     }
     .btn:hover { transform: translateY(-3px); }
     .btn:active { transform: translateY(-1px); }
+    .btn:focus-visible { outline: 3px solid var(--clr-accent); outline-offset: 2px; }
+    .btn-primary { background: var(--clr-accent); color: var(--clr-on-accent); }
+    .btn-primary:hover { background: var(--clr-accent-dark); box-shadow: 0 8px 24px rgba(127,168,212,.4); }
+    .btn-outline { background: transparent; color: var(--clr-accent); border-color: var(--clr-accent); }
+    .btn-outline:hover { background: rgba(127,168,212,.1); box-shadow: 0 8px 24px rgba(127,168,212,.2); }
 
-    .btn-primary {
-      background: var(--clr-accent);
-      color: var(--clr-on-accent);
-    }
-    .btn-primary:hover {
-      background: var(--clr-accent-dark);
-      box-shadow: 0 8px 24px rgba(127,168,212,.4);
-    }
-
-    .btn-outline {
-      background: transparent;
-      color: var(--clr-accent);
-      border-color: var(--clr-accent);
-    }
-    .btn-outline:hover {
-      background: rgba(127,168,212,.1);
-      box-shadow: 0 8px 24px rgba(127,168,212,.2);
-    }
-
-    /* ============================================================
-       HERO SECTION
-    ============================================================ */
+    /* HERO */
     #hero {
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
+      min-height: 100vh; display: flex; flex-direction: column;
+      align-items: center; justify-content: center; text-align: center;
       padding: 7rem 1rem 4rem;
       background:
         radial-gradient(ellipse at 75% 15%, rgba(127,168,212,.30) 0%, transparent 55%),
@@ -360,773 +213,315 @@
         radial-gradient(ellipse at 25% 85%, rgba(183,216,212,.26) 0%, transparent 55%),
         radial-gradient(ellipse at 85% 80%, rgba(200,221,240,.30) 0%, transparent 55%),
         var(--clr-bg);
-      position: relative;
-      overflow: hidden;
+      position: relative; overflow: hidden;
     }
-
-    /* Subtle grid overlay */
+    #hero-canvas { position: absolute; inset: 0; pointer-events: none; z-index: 0; }
     #hero::before {
-      content: '';
-      position: absolute;
-      inset: 0;
+      content: ''; position: absolute; inset: 0;
       background-image:
         linear-gradient(rgba(127,168,212,.04) 1px, transparent 1px),
         linear-gradient(90deg, rgba(127,168,212,.04) 1px, transparent 1px);
-      background-size: 60px 60px;
-      pointer-events: none;
+      background-size: 60px 60px; pointer-events: none; z-index: 1;
     }
-
-    /* Profile picture */
+    .hero-content { position: relative; z-index: 2; }
     .hero-avatar {
-      width: 160px;
-      height: 160px;
-      border-radius: 50%;
-      border: 4px solid var(--clr-accent);
+      width: 160px; height: 160px; border-radius: 50%; border: 4px solid var(--clr-accent);
       box-shadow: 0 0 0 8px rgba(127,168,212,.15), var(--shadow-glow);
-      object-fit: cover;
-      margin-bottom: 1.75rem;
-      animation: float 4s ease-in-out infinite;
+      object-fit: cover; margin-bottom: 1.75rem;
+      animation: float 4s ease-in-out infinite, pulse-glow 3s ease-in-out infinite;
     }
-
-    /* Fallback initials avatar */
-    .hero-avatar-fallback {
-      width: 160px;
-      height: 160px;
-      border-radius: 50%;
-      border: 4px solid var(--clr-accent);
-      box-shadow: 0 0 0 8px rgba(127,168,212,.15), var(--shadow-glow);
-      background: linear-gradient(135deg, #a9c8e8, #b6c4ec);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 3.5rem;
-      font-weight: 800;
-      color: var(--clr-white);
-      margin: 0 auto 1.75rem;
-      animation: float 4s ease-in-out infinite;
+    @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+    @keyframes pulse-glow {
+      0%, 100% { box-shadow: 0 0 0 8px rgba(127,168,212,.15), 0 0 24px rgba(127,168,212,.35); }
+      50% { box-shadow: 0 0 0 12px rgba(127,168,212,.25), 0 0 40px rgba(127,168,212,.5); }
     }
-
-    @keyframes float {
-      0%, 100% { transform: translateY(0); }
-      50%       { transform: translateY(-10px); }
-    }
-
     .hero-badge {
-      display: inline-block;
-      background: rgba(127,168,212,.12);
-      border: 1px solid var(--clr-border);
-      color: var(--clr-accent);
-      border-radius: 999px;
-      padding: .35rem 1rem;
-      font-size: .8rem;
-      font-weight: 600;
-      letter-spacing: .06em;
-      text-transform: uppercase;
-      margin-bottom: 1rem;
+      display: inline-block; background: rgba(127,168,212,.12); border: 1px solid var(--clr-border);
+      color: var(--clr-accent); border-radius: 999px; padding: .35rem 1rem;
+      font-size: .8rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase;
+      margin-bottom: 1rem; animation: fadeInUp 0.8s ease-out 0.2s both;
     }
-
-    /* H1 — primary SEO heading */
+    @keyframes fadeInUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
     .hero-name {
-      font-size: clamp(2.5rem, 7vw, 4.5rem);
-      font-weight: 800;
-      color: var(--clr-white);
-      line-height: 1.1;
-      letter-spacing: -.03em;
-      margin-bottom: .5rem;
+      font-size: clamp(2.5rem, 7vw, 4.5rem); font-weight: 800; color: var(--clr-white);
+      line-height: 1.1; letter-spacing: -.03em; margin-bottom: .5rem;
+      animation: fadeInUp 0.8s ease-out 0.4s both;
     }
-
-    /* Typed text role */
     .hero-role {
-      font-size: clamp(1.1rem, 3vw, 1.5rem);
-      color: var(--clr-accent);
-      font-weight: 600;
-      margin-bottom: 1.25rem;
-      min-height: 2rem;
+      font-size: clamp(1.1rem, 3vw, 1.5rem); color: var(--clr-accent); font-weight: 600;
+      margin-bottom: 1.25rem; min-height: 2rem; animation: fadeInUp 0.8s ease-out 0.6s both;
     }
-    .typed-cursor {
-      display: inline-block;
-      width: 2px;
-      height: 1.2em;
-      background: var(--clr-accent);
-      margin-left: 2px;
-      vertical-align: middle;
-      animation: blink .7s step-end infinite;
-    }
+    .typed-cursor { display: inline-block; width: 2px; height: 1.2em; background: var(--clr-accent); margin-left: 2px; vertical-align: middle; animation: blink .7s step-end infinite; }
     @keyframes blink { 50% { opacity: 0; } }
-
-    .hero-tagline {
-      max-width: 560px;
-      margin: 0 auto 2rem;
-      color: var(--clr-text-muted);
-      font-size: 1.05rem;
-    }
-
-    .hero-cta {
-      display: flex;
-      gap: 1rem;
-      justify-content: center;
-      flex-wrap: wrap;
-      margin-bottom: 3rem;
-    }
-
-    /* Stats bar */
-    .hero-stats {
-      display: flex;
-      gap: 3rem;
-      justify-content: center;
-      flex-wrap: wrap;
-      margin-bottom: 2.5rem;
-    }
+    .hero-tagline { max-width: 560px; margin: 0 auto 2rem; color: var(--clr-text-muted); font-size: 1.05rem; animation: fadeInUp 0.8s ease-out 0.8s both; }
+    .hero-cta { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; margin-bottom: 3rem; animation: fadeInUp 0.8s ease-out 1s both; }
+    .hero-stats { display: flex; gap: 3rem; justify-content: center; flex-wrap: wrap; margin-bottom: 2.5rem; animation: fadeInUp 0.8s ease-out 1.2s both; }
     .stat { text-align: center; }
-    .stat-number {
-      display: block;
-      font-size: 2rem;
-      font-weight: 800;
-      color: var(--clr-accent);
-      line-height: 1;
-    }
-    .stat-label {
-      font-size: .8rem;
-      color: var(--clr-text-muted);
-      text-transform: uppercase;
-      letter-spacing: .05em;
-    }
-
-    /* Scroll chevron */
-    .scroll-down {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: .25rem;
-      color: var(--clr-text-muted);
-      font-size: .75rem;
-      letter-spacing: .06em;
-      text-transform: uppercase;
-      animation: bounce 2s ease-in-out infinite;
-    }
+    .stat-number { display: block; font-size: 2rem; font-weight: 800; color: var(--clr-accent); line-height: 1; }
+    .stat-label { font-size: .8rem; color: var(--clr-text-muted); text-transform: uppercase; letter-spacing: .05em; }
+    .scroll-down { display: flex; flex-direction: column; align-items: center; gap: .25rem; color: var(--clr-text-muted); font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; animation: bounce 2s ease-in-out infinite, fadeInUp 0.8s ease-out 1.4s both; }
     .scroll-down i { font-size: 1.2rem; color: var(--clr-accent); }
-    @keyframes bounce {
-      0%, 100% { transform: translateY(0); }
-      50%       { transform: translateY(8px); }
-    }
+    @keyframes bounce { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(8px); } }
 
-    /* ============================================================
-       ABOUT SECTION
-    ============================================================ */
+    /* ABOUT */
     #about { background: var(--clr-bg-alt); }
-
-    .about-grid {
-      display: grid;
-      grid-template-columns: 280px 1fr;
-      gap: 3rem;
-      align-items: start;
-    }
-
-    /* Profile card */
+    .about-grid { display: grid; grid-template-columns: 280px 1fr; gap: 3rem; align-items: start; }
     .profile-card {
-      background: var(--clr-bg);
-      border: 1px solid var(--clr-border);
-      border-radius: var(--radius);
-      padding: 2rem;
-      text-align: center;
-      box-shadow: var(--shadow-card);
-      transition: box-shadow var(--transition);
+      background: var(--clr-bg); border: 1px solid var(--clr-border); border-radius: var(--radius);
+      padding: 2rem; text-align: center; box-shadow: var(--shadow-card);
+      transition: box-shadow var(--transition), transform var(--transition);
     }
-    .profile-card:hover { box-shadow: var(--shadow-glow); }
-
-    .profile-card img,
-    .profile-card-avatar {
-      width: 110px;
-      height: 110px;
-      border-radius: 50%;
-      border: 3px solid var(--clr-accent);
-      margin: 0 auto 1rem;
-      object-fit: cover;
-    }
-    .profile-card-avatar {
-      background: linear-gradient(135deg, #a9c8e8, #b6c4ec);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 2.5rem;
-      font-weight: 800;
-      color: var(--clr-white);
-    }
-
-    .profile-card h3 {
-      font-size: 1.2rem;
-      font-weight: 700;
-      color: var(--clr-white);
-    }
-    .profile-card p {
-      font-size: .85rem;
-      color: var(--clr-text-muted);
-      margin: .25rem 0 1rem;
-    }
+    .profile-card:hover { box-shadow: var(--shadow-glow); transform: translateY(-4px); }
+    .profile-card img { width: 110px; height: 110px; border-radius: 50%; border: 3px solid var(--clr-accent); margin: 0 auto 1rem; object-fit: cover; }
+    .profile-card h3 { font-size: 1.2rem; font-weight: 700; color: var(--clr-white); }
+    .profile-card p { font-size: .85rem; color: var(--clr-text-muted); margin: .25rem 0 1rem; }
     .profile-card .tag { margin: .2rem; }
-
     .about-content h2 { margin-bottom: .5rem; }
-    .about-content p {
-      color: var(--clr-text-muted);
-      margin-bottom: 1.25rem;
-      font-size: 1.02rem;
-    }
-
-    /* Highlight stats inside About */
-    .about-stats {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 1rem;
-      margin-top: 2rem;
-    }
+    .about-content p { color: var(--clr-text-muted); margin-bottom: 1.25rem; font-size: 1.02rem; }
+    .about-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 2rem; }
     .about-stat-card {
-      background: var(--clr-bg);
-      border: 1px solid var(--clr-border);
-      border-radius: var(--radius-sm);
-      padding: 1.25rem;
-      text-align: center;
-      transition: border-color var(--transition), transform var(--transition);
+      background: var(--clr-bg); border: 1px solid var(--clr-border); border-radius: var(--radius-sm);
+      padding: 1.25rem; text-align: center; transition: border-color var(--transition), transform var(--transition);
     }
-    .about-stat-card:hover {
-      border-color: var(--clr-accent);
-      transform: translateY(-4px);
-    }
-    .about-stat-card .num {
-      font-size: 1.75rem;
-      font-weight: 800;
-      color: var(--clr-accent);
-    }
-    .about-stat-card .lbl {
-      font-size: .8rem;
-      color: var(--clr-text-muted);
-    }
+    .about-stat-card:hover { border-color: var(--clr-accent); transform: translateY(-4px); }
+    .about-stat-card .num { font-size: 1.75rem; font-weight: 800; color: var(--clr-accent); }
+    .about-stat-card .lbl { font-size: .8rem; color: var(--clr-text-muted); }
+    @media (max-width: 768px) { .about-grid { grid-template-columns: 1fr; } .about-stats { grid-template-columns: repeat(3, 1fr); } }
+    @media (max-width: 480px) { .about-stats { grid-template-columns: 1fr; } }
 
-    @media (max-width: 768px) {
-      .about-grid { grid-template-columns: 1fr; }
-      .about-stats { grid-template-columns: repeat(3, 1fr); }
-    }
-    @media (max-width: 480px) {
-      .about-stats { grid-template-columns: 1fr; }
-    }
-
-    /* ============================================================
-       SKILLS SECTION
-    ============================================================ */
+    /* SKILLS */
     #skills { background: var(--clr-bg); }
-
-    .skills-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 1.5rem;
-    }
-
+    .skills-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
     .skill-card {
-      background: var(--clr-bg-card);
-      border: 1px solid var(--clr-border);
-      border-radius: var(--radius);
-      padding: 1.75rem;
-      transition: border-color var(--transition), transform var(--transition), box-shadow var(--transition);
+      background: var(--clr-bg-card); border: 1px solid var(--clr-border); border-radius: var(--radius);
+      padding: 1.75rem; transition: border-color var(--transition), transform var(--transition), box-shadow var(--transition);
     }
-    .skill-card:hover {
-      border-color: var(--clr-accent);
-      transform: translateY(-4px);
-      box-shadow: var(--shadow-glow);
-    }
-
-    .skill-card-header {
-      display: flex;
-      align-items: center;
-      gap: .75rem;
-      margin-bottom: 1.25rem;
-    }
-    .skill-card-icon {
-      width: 42px; height: 42px;
-      border-radius: var(--radius-sm);
-      background: rgba(127,168,212,.12);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 1.1rem;
-      color: var(--clr-accent);
-      flex-shrink: 0;
-    }
-    .skill-card-title {
-      font-size: 1rem;
-      font-weight: 700;
-      color: var(--clr-white);
-    }
-
+    .skill-card:hover { border-color: var(--clr-accent); transform: translateY(-4px); box-shadow: var(--shadow-glow); }
+    .skill-card-header { display: flex; align-items: center; gap: .75rem; margin-bottom: 1.25rem; }
+    .skill-card-icon { width: 42px; height: 42px; border-radius: var(--radius-sm); background: rgba(127,168,212,.12); display: flex; align-items: center; justify-content: center; font-size: 1.1rem; color: var(--clr-accent); flex-shrink: 0; }
+    .skill-card-title { font-size: 1rem; font-weight: 700; color: var(--clr-white); }
     .skill-tags { display: flex; flex-wrap: wrap; gap: .5rem; }
-
     .skill-tag {
-      display: inline-flex;
-      align-items: center;
-      gap: .35rem;
-      background: rgba(127,168,212,.08);
-      border: 1px solid rgba(127,168,212,.15);
-      color: var(--clr-text);
-      border-radius: 999px;
-      padding: .3rem .85rem;
-      font-size: .78rem;
-      font-weight: 500;
+      display: inline-flex; align-items: center; gap: .35rem;
+      background: rgba(127,168,212,.08); border: 1px solid rgba(127,168,212,.15);
+      color: var(--clr-text); border-radius: 999px; padding: .3rem .85rem;
+      font-size: .78rem; font-weight: 500;
       transition: background var(--transition), color var(--transition), transform var(--transition);
     }
-    .skill-tag:hover {
-      background: rgba(127,168,212,.2);
-      color: var(--clr-accent);
-      transform: translateY(-2px);
-    }
+    .skill-tag:hover { background: rgba(127,168,212,.2); color: var(--clr-accent); transform: translateY(-2px); }
     .skill-tag i { font-size: .7rem; color: var(--clr-accent); }
+    @media (max-width: 768px) { .skills-grid { grid-template-columns: 1fr; } }
 
-    @media (max-width: 768px) {
-      .skills-grid { grid-template-columns: 1fr; }
-    }
-
-    /* ============================================================
-       EXPERIENCE SECTION — Timeline
-    ============================================================ */
+    /* EXPERIENCE */
     #experience { background: var(--clr-bg-alt); }
-
-    .timeline {
-      position: relative;
-      padding-left: 2rem;
-    }
-    /* Vertical line */
-    .timeline::before {
-      content: '';
-      position: absolute;
-      left: 0; top: 0; bottom: 0;
-      width: 2px;
-      background: linear-gradient(to bottom, var(--clr-accent), transparent);
-    }
-
-    .timeline-item {
-      position: relative;
-      padding: 0 0 2.5rem 2rem;
-    }
-    /* Dot */
+    .timeline { position: relative; padding-left: 2rem; }
+    .timeline::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 2px; background: linear-gradient(to bottom, var(--clr-accent), transparent); }
+    .timeline-item { position: relative; padding: 0 0 2.5rem 2rem; }
     .timeline-item::before {
-      content: '';
-      position: absolute;
-      left: -6px; top: 6px;
-      width: 14px; height: 14px;
-      border-radius: 50%;
-      background: var(--clr-accent);
-      border: 3px solid var(--clr-bg-alt);
-      box-shadow: 0 0 0 4px rgba(127,168,212,.25);
+      content: ''; position: absolute; left: -6px; top: 6px;
+      width: 14px; height: 14px; border-radius: 50%; background: var(--clr-accent);
+      border: 3px solid var(--clr-bg-alt); box-shadow: 0 0 0 4px rgba(127,168,212,.25);
+      transition: transform var(--transition), box-shadow var(--transition);
     }
+    .timeline-item:hover::before { transform: scale(1.3); box-shadow: 0 0 0 6px rgba(127,168,212,.35); }
+    .timeline-card { background: var(--clr-bg); border: 1px solid var(--clr-border); border-radius: var(--radius); padding: 1.5rem; transition: border-color var(--transition), transform var(--transition); }
+    .timeline-card:hover { border-color: var(--clr-accent); transform: translateX(4px); }
+    .timeline-header { display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: .5rem; margin-bottom: .75rem; }
+    .timeline-title { font-size: 1.05rem; font-weight: 700; color: var(--clr-white); }
+    .timeline-company { font-size: .9rem; color: var(--clr-accent); font-weight: 600; }
+    .timeline-date { font-size: .8rem; color: var(--clr-text-muted); background: rgba(127,168,212,.08); padding: .25rem .75rem; border-radius: 999px; white-space: nowrap; }
+    .timeline-desc { font-size: .9rem; color: var(--clr-text-muted); margin-bottom: 1rem; }
+    .timeline-bullets { padding-left: 1rem; }
+    .timeline-bullets li { font-size: .88rem; color: var(--clr-text-muted); margin-bottom: .4rem; position: relative; }
+    .timeline-bullets li::before { content: '▹'; color: var(--clr-accent); position: absolute; left: -1rem; }
 
-    .timeline-card {
-      background: var(--clr-bg);
-      border: 1px solid var(--clr-border);
-      border-radius: var(--radius);
-      padding: 1.5rem;
-      transition: border-color var(--transition), transform var(--transition);
-    }
-    .timeline-card:hover {
-      border-color: var(--clr-accent);
-      transform: translateX(4px);
-    }
-
-    .timeline-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      flex-wrap: wrap;
-      gap: .5rem;
-      margin-bottom: .75rem;
-    }
-
-    .timeline-title {
-      font-size: 1.05rem;
-      font-weight: 700;
-      color: var(--clr-white);
-    }
-    .timeline-company {
-      font-size: .9rem;
-      color: var(--clr-accent);
-      font-weight: 600;
-    }
-    .timeline-date {
-      font-size: .8rem;
-      color: var(--clr-text-muted);
-      background: rgba(127,168,212,.08);
-      padding: .25rem .75rem;
-      border-radius: 999px;
-      white-space: nowrap;
-    }
-
-    .timeline-desc {
-      font-size: .9rem;
-      color: var(--clr-text-muted);
-      margin-bottom: 1rem;
-    }
-
-    .timeline-bullets {
-      padding-left: 1rem;
-    }
-    .timeline-bullets li {
-      font-size: .88rem;
-      color: var(--clr-text-muted);
-      margin-bottom: .4rem;
-      position: relative;
-    }
-    .timeline-bullets li::before {
-      content: '▹';
-      color: var(--clr-accent);
-      position: absolute;
-      left: -1rem;
-    }
-
-    /* ============================================================
-       PROJECTS SECTION
-    ============================================================ */
+    /* PROJECTS — Interactive Protocol Diagrams */
     #projects { background: var(--clr-bg); }
-
-    .projects-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 1.5rem;
+    .protocol-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem; margin-bottom: 3rem; }
+    .protocol-card {
+      background: var(--clr-bg-card); border: 1px solid var(--clr-border); border-radius: var(--radius);
+      padding: 2rem; transition: border-color var(--transition), transform var(--transition), box-shadow var(--transition);
+      cursor: pointer; position: relative; overflow: hidden;
     }
+    .protocol-card:hover { border-color: var(--clr-accent); transform: translateY(-6px); box-shadow: var(--shadow-glow); }
+    .protocol-card::before {
+      content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px;
+      background: linear-gradient(90deg, var(--clr-accent), var(--clr-periwinkle));
+      transform: scaleX(0); transform-origin: left; transition: transform var(--transition);
+    }
+    .protocol-card:hover::before { transform: scaleX(1); }
+    .protocol-header { display: flex; align-items: center; gap: .75rem; margin-bottom: 1.5rem; }
+    .protocol-icon { width: 48px; height: 48px; border-radius: var(--radius-sm); background: rgba(127,168,212,.12); display: flex; align-items: center; justify-content: center; font-size: 1.3rem; color: var(--clr-accent); }
+    .protocol-title { font-size: 1.1rem; font-weight: 700; color: var(--clr-white); }
+    .protocol-subtitle { font-size: .85rem; color: var(--clr-text-muted); }
+    .protocol-diagram { width: 100%; height: auto; margin: 1rem 0; border-radius: var(--radius-sm); background: var(--clr-bg-alt); border: 1px solid var(--clr-border); }
+    .protocol-diagram svg { width: 100%; height: auto; display: block; }
+    .flow-path { stroke-dasharray: 8 4; animation: flow-dash 1.5s linear infinite; }
+    @keyframes flow-dash { to { stroke-dashoffset: -24; } }
+    .protocol-desc { font-size: .9rem; color: var(--clr-text-muted); margin-top: 1rem; line-height: 1.6; }
+    .protocol-tags { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: 1rem; }
 
-    .project-card {
-      background: var(--clr-bg-card);
-      border: 1px solid var(--clr-border);
-      border-radius: var(--radius);
-      padding: 1.75rem;
-      display: flex;
-      flex-direction: column;
-      gap: .75rem;
+    .featured-project {
+      background: var(--clr-bg-card); border: 1px solid var(--clr-border); border-radius: var(--radius);
+      padding: 2.5rem; margin-top: 2rem;
       transition: border-color var(--transition), transform var(--transition), box-shadow var(--transition);
     }
-    .project-card:hover {
-      border-color: var(--clr-accent);
-      transform: translateY(-6px);
-      box-shadow: var(--shadow-glow);
-    }
+    .featured-project:hover { border-color: var(--clr-accent); transform: translateY(-4px); box-shadow: var(--shadow-glow); }
+    .featured-project-header { display: flex; align-items: center; gap: .75rem; margin-bottom: 1.5rem; }
+    .featured-project-header .project-icon { width: 56px; height: 56px; border-radius: var(--radius-sm); background: rgba(127,168,212,.12); display: flex; align-items: center; justify-content: center; font-size: 1.5rem; color: var(--clr-accent); }
+    .featured-project-title { font-size: 1.25rem; font-weight: 700; color: var(--clr-white); }
+    .featured-project-role { font-size: .9rem; color: var(--clr-accent); font-weight: 600; }
+    .featured-project-desc { font-size: .95rem; color: var(--clr-text-muted); line-height: 1.7; margin-bottom: 1.5rem; }
+    .featured-project-tags { display: flex; flex-wrap: wrap; gap: .4rem; }
+    @media (max-width: 900px) { .protocol-grid { grid-template-columns: 1fr; } }
 
-    .project-icon {
-      width: 48px; height: 48px;
-      border-radius: var(--radius-sm);
-      background: rgba(127,168,212,.12);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 1.3rem;
-      color: var(--clr-accent);
-    }
-
-    .project-title {
-      font-size: 1.05rem;
-      font-weight: 700;
-      color: var(--clr-white);
-    }
-    .project-role {
-      font-size: .82rem;
-      color: var(--clr-accent);
-      font-weight: 600;
-    }
-    .project-period {
-      font-size: .78rem;
-      color: var(--clr-text-muted);
-    }
-    .project-desc {
-      font-size: .88rem;
-      color: var(--clr-text-muted);
-      flex: 1;
-    }
-    .project-tags { display: flex; flex-wrap: wrap; gap: .4rem; }
-
-    @media (max-width: 900px) {
-      .projects-grid { grid-template-columns: 1fr 1fr; }
-    }
-    @media (max-width: 600px) {
-      .projects-grid { grid-template-columns: 1fr; }
-    }
-
-    /* ============================================================
-       CONTACT SECTION
-    ============================================================ */
+    /* CONTACT */
     #contact { background: var(--clr-bg-alt); }
-
-    .contact-inner {
-      max-width: 700px;
-      margin: 0 auto;
-      text-align: center;
-    }
-
-    .contact-links {
-      display: flex;
-      justify-content: center;
-      gap: 1.25rem;
-      flex-wrap: wrap;
-      margin: 2rem 0;
-    }
-
+    .contact-inner { max-width: 700px; margin: 0 auto; text-align: center; }
+    .contact-links { display: flex; justify-content: center; gap: 1.25rem; flex-wrap: wrap; margin: 2rem 0; }
     .contact-link-card {
-      display: flex;
-      align-items: center;
-      gap: .6rem;
-      background: var(--clr-bg);
-      border: 1px solid var(--clr-border);
-      border-radius: var(--radius-sm);
-      padding: .9rem 1.5rem;
-      font-size: .9rem;
-      font-weight: 600;
-      color: var(--clr-text);
+      display: flex; align-items: center; gap: .6rem; background: var(--clr-bg); border: 1px solid var(--clr-border);
+      border-radius: var(--radius-sm); padding: .9rem 1.5rem; font-size: .9rem; font-weight: 600; color: var(--clr-text);
       transition: border-color var(--transition), transform var(--transition), color var(--transition);
     }
     .contact-link-card i { color: var(--clr-accent); font-size: 1.1rem; }
-    .contact-link-card:hover {
-      border-color: var(--clr-accent);
-      color: var(--clr-accent);
-      transform: translateY(-3px);
-    }
-
-    /* Contact form */
-    .contact-form {
-      display: flex;
-      flex-direction: column;
-      gap: 1rem;
-      text-align: left;
-      margin-top: 2rem;
-    }
-
+    .contact-link-card:hover { border-color: var(--clr-accent); color: var(--clr-accent); transform: translateY(-3px); }
+    .contact-form { display: flex; flex-direction: column; gap: 1rem; text-align: left; margin-top: 2rem; }
     .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
-
     .form-group { display: flex; flex-direction: column; gap: .4rem; }
-
-    .form-group label {
-      font-size: .85rem;
-      font-weight: 600;
-      color: var(--clr-text-muted);
+    .form-group label { font-size: .85rem; font-weight: 600; color: var(--clr-text-muted); }
+    .form-group input, .form-group textarea {
+      background: var(--clr-bg); border: 1px solid var(--clr-border); border-radius: var(--radius-sm);
+      padding: .75rem 1rem; font-family: var(--ff-base); font-size: .9rem; color: var(--clr-text);
+      transition: border-color var(--transition), box-shadow var(--transition); resize: vertical;
     }
-
-    .form-group input,
-    .form-group textarea {
-      background: var(--clr-bg);
-      border: 1px solid var(--clr-border);
-      border-radius: var(--radius-sm);
-      padding: .75rem 1rem;
-      font-family: var(--ff-base);
-      font-size: .9rem;
-      color: var(--clr-text);
-      transition: border-color var(--transition), box-shadow var(--transition);
-      resize: vertical;
-    }
-    .form-group input:focus,
-    .form-group textarea:focus {
-      outline: none;
-      border-color: var(--clr-accent);
-      box-shadow: 0 0 0 3px rgba(127,168,212,.15);
-    }
+    .form-group input:focus, .form-group textarea:focus { outline: none; border-color: var(--clr-accent); box-shadow: 0 0 0 3px rgba(127,168,212,.15); }
     .form-group textarea { min-height: 130px; }
-
-    /* Toast */
     .toast {
-      position: fixed;
-      bottom: 2rem;
-      right: 2rem;
-      background: var(--clr-accent);
-      color: var(--clr-on-accent);
-      padding: 1rem 1.5rem;
-      border-radius: var(--radius-sm);
-      font-weight: 600;
-      font-size: .9rem;
-      box-shadow: var(--shadow-glow);
-      transform: translateY(100px);
-      opacity: 0;
-      transition: transform .4s ease, opacity .4s ease;
-      z-index: 9999;
+      position: fixed; bottom: 2rem; right: 2rem; background: var(--clr-accent); color: var(--clr-on-accent);
+      padding: 1rem 1.5rem; border-radius: var(--radius-sm); font-weight: 600; font-size: .9rem;
+      box-shadow: var(--shadow-glow); transform: translateY(100px); opacity: 0;
+      transition: transform .4s ease, opacity .4s ease; z-index: 9999;
     }
     .toast.show { transform: translateY(0); opacity: 1; }
+    @media (max-width: 560px) { .form-row { grid-template-columns: 1fr; } }
 
-    @media (max-width: 560px) {
-      .form-row { grid-template-columns: 1fr; }
-    }
-
-    /* ============================================================
-       FOOTER
-    ============================================================ */
-    footer {
-      background: var(--clr-bg);
-      border-top: 1px solid var(--clr-border);
-      padding: 1.75rem 0;
-      text-align: center;
-    }
-    footer p {
-      font-size: .85rem;
-      color: var(--clr-text-muted);
-    }
+    /* FOOTER */
+    footer { background: var(--clr-bg); border-top: 1px solid var(--clr-border); padding: 1.75rem 0; text-align: center; }
+    footer p { font-size: .85rem; color: var(--clr-text-muted); }
     footer a { color: var(--clr-accent); }
     footer a:hover { text-decoration: underline; }
 
-    /* ============================================================
-       BACK TO TOP
-    ============================================================ */
+    /* BACK TO TOP */
     #back-top {
-      position: fixed;
-      bottom: 2rem;
-      left: 2rem;
-      width: 44px; height: 44px;
-      border-radius: 50%;
-      background: var(--clr-accent);
-      color: var(--clr-on-accent);
-      border: none;
-      cursor: pointer;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 1rem;
-      opacity: 0;
-      transform: translateY(20px);
+      position: fixed; bottom: 2rem; left: 2rem; width: 44px; height: 44px; border-radius: 50%;
+      background: var(--clr-accent); color: var(--clr-on-accent); border: none; cursor: pointer;
+      display: flex; align-items: center; justify-content: center; font-size: 1rem;
+      opacity: 0; transform: translateY(20px);
       transition: opacity var(--transition), transform var(--transition), box-shadow var(--transition);
       z-index: 900;
     }
     #back-top.visible { opacity: 1; transform: translateY(0); }
     #back-top:hover { box-shadow: var(--shadow-glow); }
+    #back-top:focus-visible { outline: 3px solid var(--clr-white); outline-offset: 2px; }
+
+    :focus-visible { outline: 3px solid var(--clr-accent); outline-offset: 2px; }
+
+    @media print {
+      #navbar, #back-top, .scroll-down, .hero-cta, .contact-form, .toast, #hero-canvas { display: none !important; }
+      #hero { min-height: auto; padding: 2rem 1rem; }
+      body { background: white; color: black; }
+      .section-padding { padding: 2rem 0; }
+      .protocol-diagram { page-break-inside: avoid; }
+    }
   </style>
 </head>
 
 <body>
-  <!-- Skip to main content (accessibility) -->
   <a href="#main-content" class="skip-link">Skip to main content</a>
 
-  <!-- ============================================================
-       NAVIGATION
-  ============================================================ -->
   <nav id="navbar" role="navigation" aria-label="Main navigation">
     <div class="container nav-inner">
-      <!-- Logo -->
-      <a href="#hero" class="nav-logo" aria-label="Saravanan home">D<span>MS</span></a>
-
-      <!-- Desktop nav links -->
+      <a href="#hero" class="nav-logo" aria-label="Saravanan Mani home">D<span>MS</span></a>
       <ul class="nav-links" role="list">
-        <li><a href="#about"      aria-label="About section">About</a></li>
-        <li><a href="#skills"     aria-label="Skills section">Skills</a></li>
-        <li><a href="#experience" aria-label="Experience section">Experience</a></li>
-        <li><a href="#projects"   aria-label="Projects section">Projects</a></li>
-        <li><a href="#contact"    aria-label="Contact section">Contact</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
       </ul>
-
-      <!-- Hamburger (mobile) -->
       <button class="hamburger" id="hamburger" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="mobile-menu">
         <span></span><span></span><span></span>
       </button>
     </div>
   </nav>
 
-  <!-- Mobile fullscreen menu -->
   <nav id="mobile-menu" class="mobile-menu" aria-label="Mobile navigation" aria-hidden="true">
-    <a href="#about"      class="mobile-link">About</a>
-    <a href="#skills"     class="mobile-link">Skills</a>
+    <a href="#about" class="mobile-link">About</a>
+    <a href="#skills" class="mobile-link">Skills</a>
     <a href="#experience" class="mobile-link">Experience</a>
-    <a href="#projects"   class="mobile-link">Projects</a>
-    <a href="#contact"    class="mobile-link">Contact</a>
+    <a href="#projects" class="mobile-link">Projects</a>
+    <a href="#contact" class="mobile-link">Contact</a>
   </nav>
 
-  <!-- ============================================================
-       MAIN CONTENT
-  ============================================================ -->
   <main id="main-content">
 
-    <!-- =================== HERO =================== -->
-    <!-- H1: Primary keyword heading for SEO -->
+    <!-- ===== HERO ===== -->
     <section id="hero" aria-labelledby="hero-heading">
-      <!-- Profile picture -->
-      <img src="photo/passport_Saravanan_new.png"
-           alt="Saravanan Dharmapuri Mani — Lead IAM Engineer"
-           class="hero-avatar" width="160" height="160" />
-
-      <span class="hero-badge">
-        <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>&nbsp;
-        Available for Consulting
-      </span>
-
-      <h1 id="hero-heading" class="hero-name">Saravanan Mani</h1>
-
-      <!-- Typed role — SEO: Lead IAM Engineer keyword -->
-      <p class="hero-role" aria-live="polite">
-        <span id="typed-text"></span><span class="typed-cursor" aria-hidden="true"></span>
-      </p>
-
-      <p class="hero-tagline">
-        Lead Identity &amp; Access Management Engineer with <strong>18+ years</strong> of IT experience
-        delivering secure <strong>SSO, MFA, and Zero Trust</strong> architectures using the
-        <strong>PingIdentity</strong> suite, Microsoft Entra, OKTA.
-      </p>
-
-      <div class="hero-cta">
-        <a href="#projects" class="btn btn-primary">
-          <i class="fa-solid fa-diagram-project" aria-hidden="true"></i> View My Work
-        </a>
-        <a href="#contact" class="btn btn-outline">
-          <i class="fa-solid fa-envelope" aria-hidden="true"></i> Get In Touch
+      <canvas id="hero-canvas" aria-hidden="true"></canvas>
+      <div class="hero-content">
+        <img src="photo/passport_Saravanan_new.png"
+             alt="Saravanan Dharmapuri Mani — Lead IAM Engineer and PingIdentity Specialist"
+             class="hero-avatar" width="160" height="160" loading="eager" />
+        <span class="hero-badge">
+          <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>&nbsp; Available for Consulting
+        </span>
+        <h1 id="hero-heading" class="hero-name">Saravanan Mani</h1>
+        <p class="hero-role" aria-live="polite">
+          <span id="typed-text"></span><span class="typed-cursor" aria-hidden="true"></span>
+        </p>
+        <p class="hero-tagline">
+          Lead Identity &amp; Access Management Engineer with <strong>18+ years</strong> of IT experience
+          delivering secure <strong>SSO, MFA, and Zero Trust</strong> architectures using the
+          <strong>PingIdentity</strong> suite, Microsoft Entra, and Okta.
+        </p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">
+            <i class="fa-solid fa-diagram-project" aria-hidden="true"></i> View My Work
+          </a>
+          <a href="#contact" class="btn btn-outline">
+            <i class="fa-solid fa-envelope" aria-hidden="true"></i> Get In Touch
+          </a>
+        </div>
+        <div class="hero-stats" role="list" aria-label="Career highlights">
+          <div class="stat" role="listitem"><span class="stat-number">18+</span><span class="stat-label">Years in IT</span></div>
+          <div class="stat" role="listitem"><span class="stat-number">9+</span><span class="stat-label">Years in IAM</span></div>
+          <div class="stat" role="listitem"><span class="stat-number">4+</span><span class="stat-label">Major Enterprises</span></div>
+          <div class="stat" role="listitem"><span class="stat-number">10+</span><span class="stat-label">Years Agile</span></div>
+        </div>
+        <a href="#about" class="scroll-down" aria-label="Scroll down to About section">
+          <span>Scroll</span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
         </a>
       </div>
-
-      <!-- Key stats -->
-      <div class="hero-stats" role="list" aria-label="Career highlights">
-        <div class="stat" role="listitem">
-          <span class="stat-number" aria-label="18 plus years">18+</span>
-          <span class="stat-label">Years in IT</span>
-        </div>
-        <div class="stat" role="listitem">
-          <span class="stat-number" aria-label="9 plus years">9+</span>
-          <span class="stat-label">Years in IAM</span>
-        </div>
-        <div class="stat" role="listitem">
-          <span class="stat-number" aria-label="4 plus enterprises">4+</span>
-          <span class="stat-label">Major Enterprises</span>
-        </div>
-        <div class="stat" role="listitem">
-          <span class="stat-number">10+</span>
-          <span class="stat-label">Years Agile</span>
-        </div>
-      </div>
-
-      <a href="#about" class="scroll-down" aria-label="Scroll down to About section">
-        <span>Scroll</span>
-        <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
-      </a>
     </section>
 
-    <!-- =================== ABOUT =================== -->
-    <!-- H2: "About Me" — secondary SEO heading -->
+    <!-- ===== ABOUT ===== -->
     <section id="about" class="section-padding" aria-labelledby="about-heading">
       <div class="container">
         <div class="about-grid">
-
-          <!-- Profile card -->
           <div class="profile-card reveal">
-            <img src="photo/passport_Saravanan_new.png"
-                 alt="Saravanan Dharmapuri Mani" />
+            <img src="photo/passport_Saravanan_new.png" alt="Saravanan Dharmapuri Mani" loading="lazy" />
             <h3>Saravanan Dharmapuri Mani</h3>
             <p>Lead IAM Engineer</p>
             <div>
-              <span class="tag">PingFederate</span>
-              <span class="tag">SSO Expert</span>
-              <span class="tag">MFA Architect</span>
-              <span class="tag">OAuth2 / OIDC</span>
-              <span class="tag">SAML</span>
-              <span class="tag">Zero Trust</span>
+              <span class="tag">PingFederate</span><span class="tag">SSO Expert</span>
+              <span class="tag">MFA Architect</span><span class="tag">OAuth2 / OIDC</span>
+              <span class="tag">SAML</span><span class="tag">Zero Trust</span>
             </div>
           </div>
-
-          <!-- About content -->
           <div class="about-content reveal">
-            <!-- H2 primary About heading -->
-            <h2 id="about-heading" class="section-title">
-              About <span>Me</span>
-            </h2>
+            <h2 id="about-heading" class="section-title">About <span>Me</span></h2>
             <p class="section-subtitle">IAM Solution Architect &amp; Cybersecurity Consultant</p>
-
-            <!--
-              Professional Summary (~150 words):
-              Confident, outcome-focused, no clichés.
-              Keywords: Identity and Access Management, PingFederate, PingIdentity,
-              SSO, MFA, OAuth2, OIDC, SAML, Zero Trust, CIAM.
-            -->
             <p>
               With over 18 years in Information Technology — including 9 years dedicated to
               <strong>Identity and Access Management</strong> — I architect and deliver identity
@@ -1135,55 +530,32 @@
               while enforcing <strong>Zero Trust</strong> principles across enterprise environments.
             </p>
             <p>
-              I have worked on Microsoft Entra, OKTA and specialize in the <strong>PingIdentity</strong> suite — PingFederate, PingAccess,
+              I have worked on Microsoft Entra, Okta and specialize in the <strong>PingIdentity</strong> suite — PingFederate, PingAccess,
               PingOne MFA, and PingID — building <strong>SSO</strong> and <strong>MFA</strong>
-              platforms that protect millions of user identities using <strong>SAML, OAuth2,
-              OIDC,</strong> and WS-Trust. From migrating legacy SiteMinder environments to
-              custom Velocity Template UIs and OGNL-based policy logic, I translate complex
-              business requirements into measurable security outcomes.
+              platforms that protect millions of user identities using <strong>SAML, OAuth2, OIDC,</strong> and WS-Trust.
             </p>
             <p>
               My broader engineering foundation — Angular, Spring Boot, Node.js, PostgreSQL,
-              AWS, and Azure AD — means I can bridge identity architecture with the full
-              application stack, enabling faster delivery and more resilient integrations across
-              cross-functional teams.
+              AWS, and Azure AD — means I can bridge identity architecture with the full application stack.
             </p>
-
             <div class="about-stats" role="list" aria-label="Career stats">
-              <div class="about-stat-card reveal" role="listitem">
-                <div class="num">18+</div>
-                <div class="lbl">Years IT Experience</div>
-              </div>
-              <div class="about-stat-card reveal" role="listitem">
-                <div class="num">9+</div>
-                <div class="lbl">Years in IAM</div>
-              </div>
-              <div class="about-stat-card reveal" role="listitem">
-                <div class="num">4+</div>
-                <div class="lbl">Enterprise Clients</div>
-              </div>
+              <div class="about-stat-card reveal" role="listitem"><div class="num">18+</div><div class="lbl">Years IT Experience</div></div>
+              <div class="about-stat-card reveal" role="listitem"><div class="num">9+</div><div class="lbl">Years in IAM</div></div>
+              <div class="about-stat-card reveal" role="listitem"><div class="num">4+</div><div class="lbl">Enterprise Clients</div></div>
             </div>
           </div>
-
         </div>
       </div>
     </section>
 
-    <!-- =================== SKILLS =================== -->
-    <!-- H2: Skills — embed keywords naturally -->
+    <!-- ===== SKILLS ===== -->
     <section id="skills" class="section-padding" aria-labelledby="skills-heading">
       <div class="container">
         <div class="section-header reveal">
           <h2 id="skills-heading" class="section-title">Technical <span>Skills</span></h2>
-          <p class="section-subtitle">
-            Core competencies spanning IAM protocols, PingIdentity products, web technologies,
-            and enterprise tooling.
-          </p>
+          <p class="section-subtitle">Core competencies spanning IAM protocols, PingIdentity products, web technologies, and enterprise tooling.</p>
         </div>
-
-        <div class="skills-grid">
-
-          <!-- Card 1: IAM Security Protocols -->
+        <div class="skills-grid stagger-children">
           <div class="skill-card reveal">
             <div class="skill-card-header">
               <div class="skill-card-icon"><i class="fa-solid fa-lock" aria-hidden="true"></i></div>
@@ -1196,15 +568,12 @@
               <span class="skill-tag"><i class="fa-solid fa-circle-check"></i>WS-Trust</span>
               <span class="skill-tag"><i class="fa-solid fa-circle-check"></i>WS-Federation</span>
               <span class="skill-tag"><i class="fa-solid fa-circle-check"></i>SSL / TLS</span>
-              <span class="skill-tag"><i class="fa-solid fa-circle-check"></i>HTTPS</span>
               <span class="skill-tag"><i class="fa-solid fa-circle-check"></i>Zero Trust</span>
               <span class="skill-tag"><i class="fa-solid fa-circle-check"></i>MFA</span>
               <span class="skill-tag"><i class="fa-solid fa-circle-check"></i>SSO</span>
               <span class="skill-tag"><i class="fa-solid fa-circle-check"></i>Kerberos</span>
             </div>
           </div>
-
-          <!-- Card 2: PingIdentity Suite -->
           <div class="skill-card reveal">
             <div class="skill-card-header">
               <div class="skill-card-icon"><i class="fa-solid fa-id-badge" aria-hidden="true"></i></div>
@@ -1217,16 +586,12 @@
               <span class="skill-tag"><i class="fa-solid fa-circle-check"></i>PingID</span>
               <span class="skill-tag"><i class="fa-solid fa-circle-check"></i>Velocity Templates</span>
               <span class="skill-tag"><i class="fa-solid fa-circle-check"></i>OGNL Scripts</span>
-              <span class="skill-tag"><i class="fa-solid fa-circle-check"></i>OUD</span>
               <span class="skill-tag"><i class="fa-solid fa-circle-check"></i>LDAP</span>
-              <span class="skill-tag"><i class="fa-solid fa-circle-check"></i>Active Directory</span>
               <span class="skill-tag"><i class="fa-solid fa-circle-check"></i>Azure AD</span>
               <span class="skill-tag"><i class="fa-solid fa-circle-check"></i>IBM Trusteer</span>
               <span class="skill-tag"><i class="fa-solid fa-circle-check"></i>CyberArk</span>
             </div>
           </div>
-
-          <!-- Card 3: Web & Backend -->
           <div class="skill-card reveal">
             <div class="skill-card-header">
               <div class="skill-card-icon"><i class="fa-solid fa-code" aria-hidden="true"></i></div>
@@ -1236,366 +601,448 @@
               <span class="skill-tag"><i class="fa-brands fa-html5"></i>HTML5</span>
               <span class="skill-tag"><i class="fa-brands fa-css3-alt"></i>CSS3</span>
               <span class="skill-tag"><i class="fa-brands fa-js"></i>JavaScript</span>
-              <span class="skill-tag"><i class="fa-brands fa-angular"></i>Angular 2–8</span>
-              <span class="skill-tag"><i class="fa-solid fa-circle-check"></i>Angular JS</span>
-              <span class="skill-tag"><i class="fa-solid fa-circle-check"></i>jQuery</span>
-              <span class="skill-tag"><i class="fa-solid fa-circle-check"></i>AJAX</span>
-              <span class="skill-tag"><i class="fa-solid fa-circle-check"></i>JSON</span>
+              <span class="skill-tag"><i class="fa-brands fa-angular"></i>Angular</span>
               <span class="skill-tag"><i class="fa-brands fa-java"></i>Java</span>
               <span class="skill-tag"><i class="fa-solid fa-leaf"></i>Spring Boot</span>
               <span class="skill-tag"><i class="fa-brands fa-node-js"></i>Node.js</span>
               <span class="skill-tag"><i class="fa-solid fa-database"></i>PostgreSQL</span>
-              <span class="skill-tag"><i class="fa-solid fa-circle-check"></i>Bootstrap</span>
-              <span class="skill-tag"><i class="fa-solid fa-circle-check"></i>EXTJS</span>
-              <span class="skill-tag"><i class="fa-solid fa-circle-check"></i>AEM</span>
             </div>
           </div>
-
-          <!-- Card 4: Cloud, Monitoring & DevOps -->
           <div class="skill-card reveal">
             <div class="skill-card-header">
               <div class="skill-card-icon"><i class="fa-solid fa-cloud" aria-hidden="true"></i></div>
               <div class="skill-card-title">Cloud, Monitoring &amp; DevOps</div>
             </div>
             <div class="skill-tags">
-              <span class="skill-tag"><i class="fa-brands fa-aws"></i>AWS S3</span>
-              <span class="skill-tag"><i class="fa-brands fa-aws"></i>AWS EC2</span>
-              <span class="skill-tag"><i class="fa-brands fa-aws"></i>AWS RDS</span>
+              <span class="skill-tag"><i class="fa-brands fa-aws"></i>AWS</span>
               <span class="skill-tag"><i class="fa-brands fa-microsoft"></i>Azure DevOps</span>
               <span class="skill-tag"><i class="fa-solid fa-circle-check"></i>Splunk</span>
-              <span class="skill-tag"><i class="fa-solid fa-circle-check"></i>Logscale Humio</span>
-              <span class="skill-tag"><i class="fa-brands fa-google"></i>Google Analytics</span>
-              <span class="skill-tag"><i class="fa-brands fa-youtube"></i>YouTube API</span>
+              <span class="skill-tag"><i class="fa-solid fa-circle-check"></i>Humio</span>
               <span class="skill-tag"><i class="fa-brands fa-jira"></i>JIRA</span>
-              <span class="skill-tag"><i class="fa-solid fa-circle-check"></i>Rally</span>
-              <span class="skill-tag"><i class="fa-solid fa-circle-check"></i>VersionOne</span>
               <span class="skill-tag"><i class="fa-solid fa-circle-check"></i>Linux</span>
             </div>
           </div>
-
         </div>
       </div>
     </section>
 
-    <!-- =================== EXPERIENCE =================== -->
-    <!-- H2: Experience — SEO keyword: IAM Engineer career -->
+    <!-- ===== EXPERIENCE ===== -->
     <section id="experience" class="section-padding" aria-labelledby="experience-heading">
       <div class="container">
         <div class="section-header reveal">
           <h2 id="experience-heading" class="section-title">Work <span>Experience</span></h2>
-          <p class="section-subtitle">
-            18+ years of delivering enterprise IT and IAM solutions across major organizations.
-          </p>
+          <p class="section-subtitle">18+ years of delivering enterprise IT and IAM solutions across major organizations.</p>
         </div>
-
         <div class="timeline" role="list" aria-label="Work experience timeline">
-
-          <!-- Entry 1 -->
           <article class="timeline-item reveal" role="listitem">
             <div class="timeline-card">
               <div class="timeline-header">
-                <div>
-                  <div class="timeline-title">Lead Ping Engineer</div>
-                  <div class="timeline-company">American National Insurance</div>
-                </div>
+                <div><div class="timeline-title">Lead Ping Engineer</div><div class="timeline-company">American National Insurance</div></div>
                 <span class="timeline-date">Jan 2023 – Present</span>
               </div>
-              <p class="timeline-desc">
-                Architecting and delivering SSO and MFA solutions for employees, agents, and customers
-                using the full PingIdentity suite across CIAM and Workforce IAM contexts.
-              </p>
+              <p class="timeline-desc">Architecting and delivering SSO and MFA solutions using the full PingIdentity suite across CIAM and Workforce IAM contexts.</p>
               <ul class="timeline-bullets">
-                <li>Designed and implemented PingFederate SSO integrations and PingOne / PingID MFA for enterprise and customer applications.</li>
-                <li>Delivered mobile security with PingOne Risk-based MFA, reducing fraudulent access attempts.</li>
-                <li>Built custom PingFederate adapters, selectors, and PCVs using Velocity Templates and Java backend.</li>
+                <li>Designed PingFederate SSO integrations and PingOne / PingID MFA for enterprise applications.</li>
+                <li>Built custom PingFederate adapters, selectors, and PCVs using Velocity Templates and Java.</li>
                 <li>Authored OGNL scripts for complex PingFederate policy logic and data mappings.</li>
-                <li>Integrated with VPN, CyberArk, Humio (Logscale), and Splunk for end-to-end security observability.</li>
-                <li>Led POC initiatives and delivered business demos for emerging IAM use cases.</li>
-                <li>Configured and maintained API protection via SAML, OAuth2, OIDC, and WS-Trust through PingFederate and PingAccess.</li>
+                <li>Integrated with CyberArk, Humio, and Splunk for security observability.</li>
+                <li>Configured API protection via SAML, OAuth2, OIDC, and WS-Trust.</li>
               </ul>
               <div style="margin-top:.75rem; display:flex; flex-wrap:wrap; gap:.4rem;">
-                <span class="tag">PingFederate</span><span class="tag">PingOne MFA</span>
-                <span class="tag">SAML / OAuth2</span><span class="tag">OGNL</span>
-                <span class="tag">Humio</span><span class="tag">Splunk</span>
+                <span class="tag">PingFederate</span><span class="tag">PingOne MFA</span><span class="tag">SAML</span><span class="tag">OAuth2</span><span class="tag">OGNL</span>
               </div>
             </div>
           </article>
-
-          <!-- Entry 2 -->
           <article class="timeline-item reveal" role="listitem">
             <div class="timeline-card">
               <div class="timeline-header">
-                <div>
-                  <div class="timeline-title">Senior Consultant — Digital Identity</div>
-                  <div class="timeline-company">CGI · PNC Bank</div>
-                </div>
+                <div><div class="timeline-title">Senior Consultant — Digital Identity</div><div class="timeline-company">CGI · PNC Bank</div></div>
                 <span class="timeline-date">Apr 2018 – Dec 2022</span>
               </div>
-              <p class="timeline-desc">
-                Led CIAM identity initiatives for a major financial institution, enabling secure single
-                sign-on across web, mobile, and behind-firewall applications for millions of retail customers.
-              </p>
+              <p class="timeline-desc">Led CIAM identity initiatives for a major financial institution, enabling secure SSO across web, mobile, and behind-firewall applications.</p>
               <ul class="timeline-bullets">
-                <li>Led customer engagements to integrate retail and LOB applications with Ping Suite for SSO and MFA.</li>
-                <li>Created SAML 2.0 and WS-Federation SP endpoints in PingFederate for third-party application integrations.</li>
-                <li>Resolved Severity-1 and Severity-2 incidents, minimizing downtime for critical authentication flows.</li>
-                <li>Built risk-based MFA using IBM Trusteer for geo-location and behavioral fraud detection.</li>
-                <li>Completed full SiteMinder-to-PingFederate migration across multiple applications.</li>
-                <li>Managed custom adapter and Velocity Template code via Azure DevOps across Dev, QA, and Production.</li>
-                <li>Implemented Kerberos authentication, reference adapters, and IP whitelisting solutions.</li>
+                <li>Created SAML 2.0 and WS-Federation SP endpoints in PingFederate.</li>
+                <li>Built risk-based MFA using IBM Trusteer for geo-location fraud detection.</li>
+                <li>Completed full SiteMinder-to-PingFederate migration.</li>
+                <li>Implemented Kerberos authentication and IP whitelisting solutions.</li>
               </ul>
               <div style="margin-top:.75rem; display:flex; flex-wrap:wrap; gap:.4rem;">
-                <span class="tag">PingFederate</span><span class="tag">SAML / WS-Fed</span>
-                <span class="tag">IBM Trusteer</span><span class="tag">Azure DevOps</span>
-                <span class="tag">SiteMinder Migration</span><span class="tag">CIAM</span>
+                <span class="tag">PingFederate</span><span class="tag">SAML</span><span class="tag">IBM Trusteer</span><span class="tag">CIAM</span>
               </div>
             </div>
           </article>
-
-          <!-- Entry 3 -->
           <article class="timeline-item reveal" role="listitem">
             <div class="timeline-card">
               <div class="timeline-header">
-                <div>
-                  <div class="timeline-title">Senior Developer / Technical Lead</div>
-                  <div class="timeline-company">Wipro Technologies</div>
-                </div>
+                <div><div class="timeline-title">Senior Developer / Technical Lead</div><div class="timeline-company">Wipro Technologies</div></div>
                 <span class="timeline-date">May 2010 – Apr 2018</span>
               </div>
-              <p class="timeline-desc">
-                Led UI development and full-stack engineering for enterprise clients, delivering
-                responsive, accessible web applications and RESTful API integrations.
-              </p>
+              <p class="timeline-desc">Led UI development and full-stack engineering for enterprise clients.</p>
               <ul class="timeline-bullets">
-                <li>Developed responsive UIs with HTML5, CSS3/SCSS, Bootstrap, and Angular JS / Angular 4.</li>
-                <li>Built REST APIs with Spring Boot connected to PostgreSQL databases.</li>
-                <li>Led AEM component development and UI specification for enterprise content platforms.</li>
-                <li>Implemented MVC pattern applications using EXTJS with complex Grid, Panel, and Grouping components.</li>
-                <li>Coordinated with offshore teams and conducted design/code reviews with SMEs.</li>
-                <li>Delivered workshops and brainstorming sessions to translate business requirements into technical specifications.</li>
+                <li>Developed responsive UIs with HTML5, CSS3, Bootstrap, and Angular.</li>
+                <li>Built REST APIs with Spring Boot and PostgreSQL.</li>
+                <li>Led AEM component development for enterprise content platforms.</li>
               </ul>
               <div style="margin-top:.75rem; display:flex; flex-wrap:wrap; gap:.4rem;">
-                <span class="tag">Angular</span><span class="tag">Spring Boot</span>
-                <span class="tag">PostgreSQL</span><span class="tag">AEM</span>
-                <span class="tag">EXTJS</span><span class="tag">REST APIs</span>
+                <span class="tag">Angular</span><span class="tag">Spring Boot</span><span class="tag">PostgreSQL</span><span class="tag">AEM</span>
               </div>
             </div>
           </article>
-
-          <!-- Entry 4 -->
           <article class="timeline-item reveal" role="listitem">
             <div class="timeline-card">
               <div class="timeline-header">
-                <div>
-                  <div class="timeline-title">Associate Consultant</div>
-                  <div class="timeline-company">Polaris Soft Ltd</div>
-                </div>
+                <div><div class="timeline-title">Associate Consultant</div><div class="timeline-company">Polaris Soft Ltd</div></div>
                 <span class="timeline-date">Jun 2008 – May 2010</span>
               </div>
-              <p class="timeline-desc">
-                Owned the entire frontend of the JPMC Liquidity Solution web application.
-              </p>
+              <p class="timeline-desc">Owned the entire frontend of the JPMC Liquidity Solution web application.</p>
               <ul class="timeline-bullets">
-                <li>Architected EXTJS-based UI with multi-level grouping and organization chart visualizations.</li>
-                <li>Ensured cross-browser compatibility and resolution-responsive layouts.</li>
-                <li>Played a key role in prototype development and project sign-off with stakeholders.</li>
+                <li>Architected EXTJS-based UI with multi-level grouping visualizations.</li>
+                <li>Ensured cross-browser compatibility and responsive layouts.</li>
               </ul>
-              <div style="margin-top:.75rem; display:flex; flex-wrap:wrap; gap:.4rem;">
-                <span class="tag">EXTJS</span><span class="tag">JavaScript</span>
-                <span class="tag">CSS</span><span class="tag">JPMC</span>
-              </div>
             </div>
           </article>
-
-          <!-- Entry 5 -->
           <article class="timeline-item reveal" role="listitem">
             <div class="timeline-card">
               <div class="timeline-header">
-                <div>
-                  <div class="timeline-title">Web Developer</div>
-                  <div class="timeline-company">Six Sigma Solutions</div>
-                </div>
+                <div><div class="timeline-title">Web Developer</div><div class="timeline-company">Six Sigma Solutions</div></div>
                 <span class="timeline-date">Oct 2007 – May 2008</span>
               </div>
               <ul class="timeline-bullets">
-                <li>Converted design mockups to static HTML/CSS/JavaScript pages for FIDO.CA and ROGERS.COM.</li>
-                <li>Produced prototypes, wireframes, and interaction specifications.</li>
-                <li>Conducted usability and accessibility testing to refine deliverables.</li>
+                <li>Converted design mockups to HTML/CSS/JavaScript for FIDO.CA and ROGERS.COM.</li>
+                <li>Conducted usability and accessibility testing.</li>
               </ul>
             </div>
           </article>
-
         </div>
       </div>
     </section>
 
-    <!-- =================== PROJECTS =================== -->
-    <!-- H2: Selected Projects — SEO: enterprise IAM cybersecurity projects -->
+    <!-- ===== PROJECTS — Interactive Protocol Diagrams ===== -->
     <section id="projects" class="section-padding" aria-labelledby="projects-heading">
       <div class="container">
         <div class="section-header reveal">
-          <h2 id="projects-heading" class="section-title">Selected <span>Projects</span></h2>
+          <h2 id="projects-heading" class="section-title">Identity and Access Management<span> Flows</span></h2>
           <p class="section-subtitle">
-            Featured enterprise Identity &amp; Access Management engagements delivering
-            measurable cybersecurity outcomes.
+            Featured enterprise Identity &amp; Access Management engagements with interactive
+            protocol flow diagrams. Explore how SAML, OAuth2, OIDC, SSO, and MFA work in production.
           </p>
         </div>
 
-        <div class="projects-grid">
+        <!-- Protocol Flow Diagrams Grid -->
+        <div class="protocol-grid stagger-children">
 
-          <!-- Project 1 -->
-          <article class="project-card reveal" aria-label="American National Insurance IAM project">
-            <div class="project-icon">
-              <i class="fa-solid fa-building-shield" aria-hidden="true"></i>
+          <!-- CARD 1: SAML 2.0 Authentication Flow -->
+          <article class="protocol-card reveal" aria-label="SAML 2.0 Authentication Flow Diagram">
+            <div class="protocol-header">
+              <div class="protocol-icon"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i></div>
+              <div>
+                <div class="protocol-title">SAML 2.0 Authentication Flow</div>
+                <div class="protocol-subtitle">Enterprise SSO with XML Assertions</div>
+              </div>
             </div>
-            <div>
-              <div class="project-title">Enterprise SSO &amp; MFA Platform</div>
-              <div class="project-role">Lead Ping Engineer</div>
-              <div class="project-period">Jan 2023 – Present</div>
+
+            <!-- SVG Diagram: SAML Flow -->
+            <div class="protocol-diagram" role="img" aria-label="SAML authentication flow: User requests access, Service Provider sends AuthnRequest to Identity Provider, user authenticates with MFA, IdP returns signed SAML Assertion, SP validates and grants access">
+              <svg viewBox="0 0 500 280" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect width="500" height="280" fill="#f6f9fc" rx="8"/>
+                <!-- Actor boxes -->
+                <rect x="20" y="20" width="100" height="40" rx="8" fill="#7fa8d4" opacity="0.15" stroke="#7fa8d4" stroke-width="2"/>
+                <text x="70" y="45" text-anchor="middle" fill="#2c3540" font-size="12" font-weight="700">User</text>
+                <rect x="200" y="20" width="100" height="40" rx="8" fill="#7fa8d4" opacity="0.15" stroke="#7fa8d4" stroke-width="2"/>
+                <text x="250" y="45" text-anchor="middle" fill="#2c3540" font-size="12" font-weight="700">Service Provider</text>
+                <rect x="380" y="20" width="100" height="40" rx="8" fill="#7fa8d4" opacity="0.15" stroke="#7fa8d4" stroke-width="2"/>
+                <text x="430" y="45" text-anchor="middle" fill="#2c3540" font-size="12" font-weight="700">Identity Provider</text>
+                <!-- Lifelines -->
+                <line x1="70" y1="60" x2="70" y2="260" stroke="#b6c4ec" stroke-width="1" stroke-dasharray="4 4"/>
+                <line x1="250" y1="60" x2="250" y2="260" stroke="#b6c4ec" stroke-width="1" stroke-dasharray="4 4"/>
+                <line x1="430" y1="60" x2="430" y2="260" stroke="#b6c4ec" stroke-width="1" stroke-dasharray="4 4"/>
+                <!-- Flow arrows -->
+                <line x1="70" y1="80" x2="250" y2="80" stroke="#7fa8d4" stroke-width="2" marker-end="url(#arrowSAML)" class="flow-path"/>
+                <text x="160" y="75" text-anchor="middle" fill="#46515e" font-size="10">1. Access Request</text>
+                <line x1="250" y1="110" x2="430" y2="110" stroke="#7fa8d4" stroke-width="2" marker-end="url(#arrowSAML)" class="flow-path"/>
+                <text x="340" y="105" text-anchor="middle" fill="#46515e" font-size="10">2. SAML AuthnRequest</text>
+                <line x1="430" y1="140" x2="70" y2="140" stroke="#6191c4" stroke-width="2" marker-end="url(#arrowSAML)" class="flow-path"/>
+                <text x="250" y="135" text-anchor="middle" fill="#46515e" font-size="10">3. Authenticate + MFA</text>
+                <line x1="430" y1="170" x2="250" y2="170" stroke="#7fa8d4" stroke-width="2" marker-end="url(#arrowSAML)" class="flow-path"/>
+                <text x="340" y="165" text-anchor="middle" fill="#46515e" font-size="10">4. SAML Assertion</text>
+                <line x1="250" y1="200" x2="70" y2="200" stroke="#7fa8d4" stroke-width="2" marker-end="url(#arrowSAML)" class="flow-path"/>
+                <text x="160" y="195" text-anchor="middle" fill="#46515e" font-size="10">5. Access Granted</text>
+                <defs>
+                  <marker id="arrowSAML" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+                    <polygon points="0 0, 10 3.5, 0 7" fill="#7fa8d4"/>
+                  </marker>
+                </defs>
+                <!-- Legend -->
+                <rect x="20" y="230" width="460" height="30" rx="6" fill="#e9f1f9" stroke="#b6c4ec" stroke-width="1"/>
+                <text x="250" y="250" text-anchor="middle" fill="#46515e" font-size="10">XML-based federation | Signed Assertions | X.509 Certificates | JIT Provisioning</text>
+              </svg>
             </div>
-            <p class="project-desc">
-              Designed and implemented an enterprise-wide Single Sign-On and Multi-Factor
-              Authentication platform for American National Insurance, securing employee,
-              agent, and customer applications. Delivered PingOne Risk-based adaptive MFA
-              and custom PingFederate integrations reducing authentication overhead by
-              centralizing identity across all LOBs.
+
+            <p class="protocol-desc">
+              <strong>SAML (Security Assertion Markup Language)</strong> is the enterprise standard for federated single sign-on. The Service Provider (SP) redirects the user to the Identity Provider (IdP) for authentication. After successful login (often with MFA), the IdP issues a digitally signed XML <strong>SAML Assertion</strong> containing identity claims. The SP validates the assertion signature and grants access without ever seeing the user's password.
             </p>
-            <div class="project-tags">
-              <span class="tag">PingFederate</span>
-              <span class="tag">PingOne MFA</span>
-              <span class="tag">PingID</span>
-              <span class="tag">SAML</span>
-              <span class="tag">OAuth2</span>
-              <span class="tag">OGNL</span>
-              <span class="tag">Velocity Templates</span>
-              <span class="tag">Humio</span>
-              <span class="tag">Splunk</span>
+            <div class="protocol-tags">
+              <span class="tag">SAML 2.0</span><span class="tag">XML Assertions</span><span class="tag">X.509</span><span class="tag">Federation</span><span class="tag">Enterprise SSO</span>
             </div>
           </article>
 
-          <!-- Project 2 -->
-          <article class="project-card reveal" aria-label="PNC Digital Identity CIAM project">
-            <div class="project-icon">
-              <i class="fa-solid fa-id-card-clip" aria-hidden="true"></i>
+          <!-- CARD 2: OAuth 2.0 Authorization Flow -->
+          <article class="protocol-card reveal" aria-label="OAuth 2.0 Authorization Code Flow Diagram">
+            <div class="protocol-header">
+              <div class="protocol-icon"><i class="fa-solid fa-key" aria-hidden="true"></i></div>
+              <div>
+                <div class="protocol-title">OAuth 2.0 Authorization Flow</div>
+                <div class="protocol-subtitle">Delegated Authorization with Tokens</div>
+              </div>
             </div>
-            <div>
-              <div class="project-title">Digital Identity &amp; CIAM Portal</div>
-              <div class="project-role">Senior Consultant · CGI / PNC Bank</div>
-              <div class="project-period">Apr 2018 – Dec 2022</div>
+
+            <!-- SVG Diagram: OAuth2 Flow -->
+            <div class="protocol-diagram" role="img" aria-label="OAuth2 flow: User requests login, Client app redirects to Authorization Server, user authenticates and grants consent, Auth Server returns authorization code, Client exchanges code for access token, Client uses token to access protected resources">
+              <svg viewBox="0 0 500 300" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect width="500" height="300" fill="#f6f9fc" rx="8"/>
+                <!-- Actor boxes -->
+                <rect x="10" y="15" width="90" height="35" rx="8" fill="#b7d8d4" opacity="0.3" stroke="#7fa8d4" stroke-width="2"/>
+                <text x="55" y="37" text-anchor="middle" fill="#2c3540" font-size="11" font-weight="700">User</text>
+                <rect x="130" y="15" width="110" height="35" rx="8" fill="#b7d8d4" opacity="0.3" stroke="#7fa8d4" stroke-width="2"/>
+                <text x="185" y="37" text-anchor="middle" fill="#2c3540" font-size="11" font-weight="700">Client App</text>
+                <rect x="270" y="15" width="110" height="35" rx="8" fill="#b7d8d4" opacity="0.3" stroke="#7fa8d4" stroke-width="2"/>
+                <text x="325" y="37" text-anchor="middle" fill="#2c3540" font-size="11" font-weight="700">Auth Server</text>
+                <rect x="410" y="15" width="80" height="35" rx="8" fill="#b7d8d4" opacity="0.3" stroke="#7fa8d4" stroke-width="2"/>
+                <text x="450" y="37" text-anchor="middle" fill="#2c3540" font-size="11" font-weight="700">Resource</text>
+                <!-- Lifelines -->
+                <line x1="55" y1="50" x2="55" y2="270" stroke="#b6c4ec" stroke-width="1" stroke-dasharray="4 4"/>
+                <line x1="185" y1="50" x2="185" y2="270" stroke="#b6c4ec" stroke-width="1" stroke-dasharray="4 4"/>
+                <line x1="325" y1="50" x2="325" y2="270" stroke="#b6c4ec" stroke-width="1" stroke-dasharray="4 4"/>
+                <line x1="450" y1="50" x2="450" y2="270" stroke="#b6c4ec" stroke-width="1" stroke-dasharray="4 4"/>
+                <!-- Flow arrows -->
+                <line x1="55" y1="70" x2="185" y2="70" stroke="#7fa8d4" stroke-width="2" marker-end="url(#arrowOAuth)" class="flow-path"/>
+                <text x="120" y="65" text-anchor="middle" fill="#46515e" font-size="9">1. Login Request</text>
+                <line x1="185" y1="95" x2="325" y2="95" stroke="#7fa8d4" stroke-width="2" marker-end="url(#arrowOAuth)" class="flow-path"/>
+                <text x="255" y="90" text-anchor="middle" fill="#46515e" font-size="9">2. /authorize + scope</text>
+                <line x1="325" y1="120" x2="55" y2="120" stroke="#6191c4" stroke-width="2" marker-end="url(#arrowOAuth)" class="flow-path"/>
+                <text x="190" y="115" text-anchor="middle" fill="#46515e" font-size="9">3. Consent + Auth</text>
+                <line x1="55" y1="145" x2="325" y2="145" stroke="#7fa8d4" stroke-width="2" marker-end="url(#arrowOAuth)" class="flow-path"/>
+                <text x="190" y="140" text-anchor="middle" fill="#46515e" font-size="9">4. Auth Code</text>
+                <line x1="185" y1="170" x2="325" y2="170" stroke="#7fa8d4" stroke-width="2" marker-end="url(#arrowOAuth)" class="flow-path"/>
+                <text x="255" y="165" text-anchor="middle" fill="#46515e" font-size="9">5. Code + secret</text>
+                <line x1="325" y1="195" x2="185" y2="195" stroke="#7fa8d4" stroke-width="2" marker-end="url(#arrowOAuth)" class="flow-path"/>
+                <text x="255" y="190" text-anchor="middle" fill="#46515e" font-size="9">6. Access Token</text>
+                <line x1="185" y1="220" x2="450" y2="220" stroke="#7fa8d4" stroke-width="2" marker-end="url(#arrowOAuth)" class="flow-path"/>
+                <text x="317" y="215" text-anchor="middle" fill="#46515e" font-size="9">7. API + Token</text>
+                <line x1="450" y1="245" x2="185" y2="245" stroke="#7fa8d4" stroke-width="2" marker-end="url(#arrowOAuth)" class="flow-path"/>
+                <text x="317" y="240" text-anchor="middle" fill="#46515e" font-size="9">8. Protected Data</text>
+                <defs>
+                  <marker id="arrowOAuth" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+                    <polygon points="0 0, 10 3.5, 0 7" fill="#7fa8d4"/>
+                  </marker>
+                </defs>
+              </svg>
             </div>
-            <p class="project-desc">
-              Architected the customer digital identity platform for PNC Bank, enabling a
-              unified SSO experience across desktop, mobile, and behind-firewall applications.
-              Integrated IBM Trusteer for geo-location risk scoring and built adaptive MFA
-              flows. Executed a full SiteMinder-to-PingFederate migration for multiple
-              enterprise applications.
+
+            <p class="protocol-desc">
+              <strong>OAuth 2.0</strong> is an authorization framework enabling secure delegated access. The <strong>Authorization Code Grant</strong> flow is the most secure pattern: the client redirects the user to the Authorization Server, which authenticates the user and returns an authorization code. The client exchanges this code (with its secret) for an <strong>access token</strong> and optionally a <strong>refresh token</strong>, which it uses to call protected APIs on the Resource Server.
             </p>
-            <div class="project-tags">
-              <span class="tag">PingFederate</span>
-              <span class="tag">PingAccess</span>
-              <span class="tag">IBM Trusteer</span>
-              <span class="tag">SAML 2.0</span>
-              <span class="tag">WS-Federation</span>
-              <span class="tag">SiteMinder Migration</span>
-              <span class="tag">Azure DevOps</span>
+            <div class="protocol-tags">
+              <span class="tag">OAuth 2.0</span><span class="tag">Authorization Code</span><span class="tag">Access Token</span><span class="tag">Refresh Token</span><span class="tag">PKCE</span><span class="tag">Scope</span>
             </div>
           </article>
 
-          <!-- Project 3 -->
-          <article class="project-card reveal" aria-label="JPMC Liquidity Solution UI project">
-            <div class="project-icon">
-              <i class="fa-solid fa-chart-network" aria-hidden="true"></i>
+          <!-- CARD 3: OpenID Connect (OIDC) Flow -->
+          <article class="protocol-card reveal" aria-label="OpenID Connect OIDC Authentication Flow Diagram">
+            <div class="protocol-header">
+              <div class="protocol-icon"><i class="fa-solid fa-id-card" aria-hidden="true"></i></div>
+              <div>
+                <div class="protocol-title">OpenID Connect (OIDC) Flow</div>
+                <div class="protocol-subtitle">Identity Layer on top of OAuth 2.0</div>
+              </div>
             </div>
-            <div>
-              <div class="project-title">JPMC Liquidity Solution UI</div>
-              <div class="project-role">Associate Consultant · Polaris Soft</div>
-              <div class="project-period">Jun 2008 – May 2010</div>
+
+            <!-- SVG Diagram: OIDC Flow -->
+            <div class="protocol-diagram" role="img" aria-label="OIDC flow: User Agent requests authentication, Relying Party redirects to OpenID Provider with openid scope, user authenticates, OP returns authorization code, RP exchanges code for ID Token and Access Token, user session established">
+              <svg viewBox="0 0 500 280" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect width="500" height="280" fill="#f6f9fc" rx="8"/>
+                <!-- Actor boxes -->
+                <rect x="20" y="20" width="100" height="40" rx="8" fill="#b6c4ec" opacity="0.3" stroke="#7fa8d4" stroke-width="2"/>
+                <text x="70" y="45" text-anchor="middle" fill="#2c3540" font-size="12" font-weight="700">User Agent</text>
+                <rect x="200" y="20" width="100" height="40" rx="8" fill="#b6c4ec" opacity="0.3" stroke="#7fa8d4" stroke-width="2"/>
+                <text x="250" y="45" text-anchor="middle" fill="#2c3540" font-size="12" font-weight="700">Relying Party</text>
+                <rect x="380" y="20" width="100" height="40" rx="8" fill="#b6c4ec" opacity="0.3" stroke="#7fa8d4" stroke-width="2"/>
+                <text x="430" y="45" text-anchor="middle" fill="#2c3540" font-size="12" font-weight="700">OpenID Provider</text>
+                <!-- Lifelines -->
+                <line x1="70" y1="60" x2="70" y2="260" stroke="#b6c4ec" stroke-width="1" stroke-dasharray="4 4"/>
+                <line x1="250" y1="60" x2="250" y2="260" stroke="#b6c4ec" stroke-width="1" stroke-dasharray="4 4"/>
+                <line x1="430" y1="60" x2="430" y2="260" stroke="#b6c4ec" stroke-width="1" stroke-dasharray="4 4"/>
+                <!-- Flow arrows -->
+                <line x1="70" y1="80" x2="250" y2="80" stroke="#7fa8d4" stroke-width="2" marker-end="url(#arrowOIDC)" class="flow-path"/>
+                <text x="160" y="75" text-anchor="middle" fill="#46515e" font-size="10">1. Auth Request</text>
+                <line x1="250" y1="105" x2="430" y2="105" stroke="#7fa8d4" stroke-width="2" marker-end="url(#arrowOIDC)" class="flow-path"/>
+                <text x="340" y="100" text-anchor="middle" fill="#46515e" font-size="10">2. /authorize + openid</text>
+                <line x1="430" y1="130" x2="70" y2="130" stroke="#6191c4" stroke-width="2" marker-end="url(#arrowOIDC)" class="flow-path"/>
+                <text x="250" y="125" text-anchor="middle" fill="#46515e" font-size="10">3. User Login + Consent</text>
+                <line x1="70" y1="155" x2="430" y2="155" stroke="#7fa8d4" stroke-width="2" marker-end="url(#arrowOIDC)" class="flow-path"/>
+                <text x="250" y="150" text-anchor="middle" fill="#46515e" font-size="10">4. Authorization Code</text>
+                <line x1="250" y1="180" x2="430" y2="180" stroke="#7fa8d4" stroke-width="2" marker-end="url(#arrowOIDC)" class="flow-path"/>
+                <text x="340" y="175" text-anchor="middle" fill="#46515e" font-size="10">5. Token Request</text>
+                <line x1="430" y1="205" x2="250" y2="205" stroke="#7fa8d4" stroke-width="2" marker-end="url(#arrowOIDC)" class="flow-path"/>
+                <text x="340" y="200" text-anchor="middle" fill="#46515e" font-size="10">6. ID Token + Access Token</text>
+                <line x1="250" y1="230" x2="70" y2="230" stroke="#7fa8d4" stroke-width="2" marker-end="url(#arrowOIDC)" class="flow-path"/>
+                <text x="160" y="225" text-anchor="middle" fill="#46515e" font-size="10">7. Authenticated Session</text>
+                <defs>
+                  <marker id="arrowOIDC" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+                    <polygon points="0 0, 10 3.5, 0 7" fill="#7fa8d4"/>
+                  </marker>
+                </defs>
+                <!-- Legend -->
+                <rect x="20" y="245" width="460" height="28" rx="6" fill="#e9f1f9" stroke="#b6c4ec" stroke-width="1"/>
+                <text x="250" y="263" text-anchor="middle" fill="#46515e" font-size="10">JWT ID Token | Claims: sub, iss, aud, exp | UserInfo Endpoint | Discovery</text>
+              </svg>
             </div>
-            <p class="project-desc">
-              Solely responsible for the complete frontend of JPMorgan Chase's Liquidity
-              Solution web application. Delivered advanced EXTJS-based multi-grouping
-              and organization chart visualizations for investment flow analysis, ensuring
-              cross-browser compatibility and leading the prototype to project sign-off.
+
+            <p class="protocol-desc">
+              <strong>OpenID Connect (OIDC)</strong> extends OAuth 2.0 with an identity layer, adding the <strong>ID Token</strong> — a JWT containing authenticated user claims (<code>sub</code>, <code>iss</code>, <code>aud</code>, <code>exp</code>). The Relying Party requests the <code>openid</code> scope during authorization, receives the ID Token at the token endpoint, validates its signature, and establishes an authenticated session. OIDC also provides a <strong>UserInfo endpoint</strong> for retrieving additional profile data.
             </p>
-            <div class="project-tags">
-              <span class="tag">EXTJS</span>
-              <span class="tag">JavaScript</span>
-              <span class="tag">CSS</span>
-              <span class="tag">Cross-browser</span>
+            <div class="protocol-tags">
+              <span class="tag">OIDC</span><span class="tag">ID Token</span><span class="tag">JWT</span><span class="tag">Claims</span><span class="tag">UserInfo</span><span class="tag">Discovery</span>
+            </div>
+          </article>
+
+          <!-- CARD 4: MFA & Step-Up Authentication Flow -->
+          <article class="protocol-card reveal" aria-label="Multi-Factor Authentication MFA and Step-Up Flow Diagram">
+            <div class="protocol-header">
+              <div class="protocol-icon"><i class="fa-solid fa-mobile-screen-button" aria-hidden="true"></i></div>
+              <div>
+                <div class="protocol-title">MFA &amp; Step-Up Authentication</div>
+                <div class="protocol-subtitle">Risk-Based Adaptive Authentication</div>
+              </div>
+            </div>
+
+            <!-- SVG Diagram: MFA Flow -->
+            <div class="protocol-diagram" role="img" aria-label="MFA flow: User enters password, Identity Provider evaluates risk score, if low risk access granted directly, if high risk step-up MFA challenge issued, user completes MFA, access granted">
+              <svg viewBox="0 0 500 300" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect width="500" height="300" fill="#f6f9fc" rx="8"/>
+                <!-- Actor boxes -->
+                <rect x="20" y="15" width="100" height="35" rx="8" fill="#b7d8d4" opacity="0.4" stroke="#7fa8d4" stroke-width="2"/>
+                <text x="70" y="37" text-anchor="middle" fill="#2c3540" font-size="12" font-weight="700">User</text>
+                <rect x="180" y="15" width="120" height="35" rx="8" fill="#b7d8d4" opacity="0.4" stroke="#7fa8d4" stroke-width="2"/>
+                <text x="240" y="37" text-anchor="middle" fill="#2c3540" font-size="11" font-weight="700">Identity Provider</text>
+                <rect x="360" y="15" width="120" height="35" rx="8" fill="#b7d8d4" opacity="0.4" stroke="#7fa8d4" stroke-width="2"/>
+                <text x="420" y="37" text-anchor="middle" fill="#2c3540" font-size="11" font-weight="700">Risk Engine</text>
+                <!-- Lifelines -->
+                <line x1="70" y1="50" x2="70" y2="270" stroke="#b6c4ec" stroke-width="1" stroke-dasharray="4 4"/>
+                <line x1="240" y1="50" x2="240" y2="270" stroke="#b6c4ec" stroke-width="1" stroke-dasharray="4 4"/>
+                <line x1="420" y1="50" x2="420" y2="270" stroke="#b6c4ec" stroke-width="1" stroke-dasharray="4 4"/>
+                <!-- Flow arrows -->
+                <line x1="70" y1="70" x2="240" y2="70" stroke="#7fa8d4" stroke-width="2" marker-end="url(#arrowMFA)" class="flow-path"/>
+                <text x="155" y="65" text-anchor="middle" fill="#46515e" font-size="10">1. Username + Password</text>
+                <line x1="240" y1="95" x2="420" y2="95" stroke="#7fa8d4" stroke-width="2" marker-end="url(#arrowMFA)" class="flow-path"/>
+                <text x="330" y="90" text-anchor="middle" fill="#46515e" font-size="10">2. Risk Evaluation</text>
+                <line x1="420" y1="120" x2="240" y2="120" stroke="#6191c4" stroke-width="2" marker-end="url(#arrowMFA)" class="flow-path"/>
+                <text x="330" y="115" text-anchor="middle" fill="#46515e" font-size="10">3. Risk Score + Context</text>
+                <!-- Decision diamond -->
+                <polygon points="240,150 210,170 240,190 270,170" fill="#e9f1f9" stroke="#7fa8d4" stroke-width="2"/>
+                <text x="240" y="174" text-anchor="middle" fill="#2c3540" font-size="9" font-weight="700">Low Risk?</text>
+                <!-- Low risk path -->
+                <line x1="210" y1="170" x2="70" y2="170" stroke="#7fa8d4" stroke-width="2" marker-end="url(#arrowMFA)" class="flow-path"/>
+                <text x="140" y="165" text-anchor="middle" fill="#46515e" font-size="9">Yes → Access</text>
+                <!-- High risk path -->
+                <line x1="270" y1="170" x2="420" y2="170" stroke="#d47f7f" stroke-width="2" marker-end="url(#arrowMFA)" class="flow-path"/>
+                <text x="345" y="165" text-anchor="middle" fill="#46515e" font-size="9">No → Step-Up</text>
+                <line x1="420" y1="195" x2="70" y2="195" stroke="#d47f7f" stroke-width="2" marker-end="url(#arrowMFA)" class="flow-path"/>
+                <text x="245" y="190" text-anchor="middle" fill="#46515e" font-size="10">4. MFA Challenge (Push / TOTP / SMS)</text>
+                <line x1="70" y1="220" x2="420" y2="220" stroke="#7fa8d4" stroke-width="2" marker-end="url(#arrowMFA)" class="flow-path"/>
+                <text x="245" y="215" text-anchor="middle" fill="#46515e" font-size="10">5. MFA Response</text>
+                <line x1="420" y1="245" x2="70" y2="245" stroke="#7fa8d4" stroke-width="2" marker-end="url(#arrowMFA)" class="flow-path"/>
+                <text x="245" y="240" text-anchor="middle" fill="#46515e" font-size="10">6. Access Granted + Session</text>
+                <defs>
+                  <marker id="arrowMFA" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+                    <polygon points="0 0, 10 3.5, 0 7" fill="#7fa8d4"/>
+                  </marker>
+                </defs>
+                <!-- Legend -->
+                <rect x="20" y="255" width="460" height="35" rx="6" fill="#e9f1f9" stroke="#b6c4ec" stroke-width="1"/>
+                <text x="250" y="275" text-anchor="middle" fill="#46515e" font-size="10">Context: Device | Location | IP | Behavior | Time | Biometric</text>
+              </svg>
+            </div>
+
+            <p class="protocol-desc">
+              <strong>Multi-Factor Authentication (MFA)</strong> adds layers of security beyond passwords. In a <strong>risk-based adaptive</strong> flow, the Identity Provider evaluates context (device trust, geolocation, IP reputation, behavioral biometrics) after primary authentication. If the risk score exceeds a threshold, the user is challenged with a step-up factor: push notification, TOTP, SMS, hardware key, or biometric verification. This ensures strong security without friction for low-risk scenarios.
+            </p>
+            <div class="protocol-tags">
+              <span class="tag">MFA</span><span class="tag">Risk-Based</span><span class="tag">Step-Up Auth</span><span class="tag">Push Notification</span><span class="tag">TOTP</span><span class="tag">Biometric</span><span class="tag">Adaptive</span>
             </div>
           </article>
 
         </div>
+
+        <!-- Featured Enterprise Project -->
+        <article class="featured-project reveal" aria-label="Enterprise SSO and MFA Platform Project">
+          <div class="featured-project-header">
+            <div class="project-icon"><i class="fa-solid fa-building-shield" aria-hidden="true"></i></div>
+            <div>
+              <div class="featured-project-title">Enterprise SSO &amp; MFA Platform — American National Insurance</div>
+              <div class="featured-project-role">Lead Ping Engineer · Jan 2023 – Present</div>
+            </div>
+          </div>
+          <p class="featured-project-desc">
+            Designed and implemented a comprehensive enterprise-wide <strong>Single Sign-On</strong> and <strong>Multi-Factor Authentication</strong> platform securing employee, agent, and customer applications. The architecture leverages <strong>PingFederate</strong> as the SAML/OAuth2/OIDC identity provider, <strong>PingOne MFA</strong> and <strong>PingID</strong> for adaptive multi-factor authentication, and <strong>PingAccess</strong> for API protection. Custom Velocity Template UIs and OGNL-based policy logic provide tailored authentication experiences. Integrated with CyberArk for privileged access, Splunk and Humio for security observability, and VPN solutions for remote workforce security. The platform supports millions of authentication transactions monthly with 99.9% uptime.
+          </p>
+          <div class="featured-project-tags">
+            <span class="tag">PingFederate</span><span class="tag">PingOne MFA</span><span class="tag">PingID</span><span class="tag">PingAccess</span>
+            <span class="tag">SAML 2.0</span><span class="tag">OAuth2</span><span class="tag">OIDC</span><span class="tag">OGNL</span>
+            <span class="tag">Velocity Templates</span><span class="tag">CyberArk</span><span class="tag">Splunk</span><span class="tag">Humio</span>
+          </div>
+        </article>
+
       </div>
     </section>
 
-    <!-- =================== CONTACT =================== -->
-    <!-- H2: Contact -->
+    <!-- ===== CONTACT ===== -->
     <section id="contact" class="section-padding" aria-labelledby="contact-heading">
       <div class="container">
         <div class="contact-inner">
           <div class="reveal">
             <h2 id="contact-heading" class="section-title">Let's <span>Connect</span></h2>
-            <p class="section-subtitle">
-              Open to consulting engagements, IAM architecture discussions, and collaboration
-              opportunities.
-            </p>
+            <p class="section-subtitle">Open to consulting engagements, IAM architecture discussions, and collaboration opportunities in cybersecurity and identity management.</p>
           </div>
-
-          <!-- Quick contact links -->
           <div class="contact-links reveal">
-            <a href="https://www.linkedin.com/in/saravanandm/" class="contact-link-card"
-               target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile (opens in new tab)">
+            <a href="https://www.linkedin.com/in/saravanandm/" class="contact-link-card" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile (opens in new tab)">
               <i class="fa-brands fa-linkedin" aria-hidden="true"></i> linkedin.com/in/saravanandm
             </a>
-            <a href="https://dmsaravanan1983.github.io" class="contact-link-card"
-               target="_blank" rel="noopener noreferrer" aria-label="Personal website (opens in new tab)">
+            <a href="https://dmsaravanan1983.github.io" class="contact-link-card" target="_blank" rel="noopener noreferrer" aria-label="Personal website (opens in new tab)">
               <i class="fa-solid fa-globe" aria-hidden="true"></i> https://github.com/dmsaravanan1983
             </a>
             <span class="contact-link-card" aria-label="Location">
               <i class="fa-solid fa-location-dot" aria-hidden="true"></i> Charlotte, North Carolina
             </span>
           </div>
-
-          <!-- Contact form -->
           <form class="contact-form reveal" id="contact-form" novalidate aria-label="Contact form">
             <div class="form-row">
               <div class="form-group">
                 <label for="name">Full Name</label>
-                <input type="text" id="name" name="name" placeholder="Jane Smith"
-                       required autocomplete="name" aria-required="true" />
+                <input type="text" id="name" name="name" placeholder="Jane Smith" required autocomplete="name" aria-required="true" />
               </div>
               <div class="form-group">
                 <label for="email">Email Address</label>
-                <input type="email" id="email" name="email" placeholder="jane@company.com"
-                       required autocomplete="email" aria-required="true" />
+                <input type="email" id="email" name="email" placeholder="jane@company.com" required autocomplete="email" aria-required="true" />
               </div>
             </div>
             <div class="form-group">
               <label for="subject">Subject</label>
-              <input type="text" id="subject" name="subject"
-                     placeholder="IAM Consulting Inquiry" />
+              <input type="text" id="subject" name="subject" placeholder="IAM Consulting Inquiry" />
             </div>
             <div class="form-group">
               <label for="message">Message</label>
-              <textarea id="message" name="message" rows="5"
-                        placeholder="Tell me about your identity or security challenge..."
-                        required aria-required="true"></textarea>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your identity or security challenge..." required aria-required="true"></textarea>
             </div>
             <button type="submit" class="btn btn-primary" style="align-self:flex-start">
               <i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Send Message
             </button>
           </form>
-
         </div>
       </div>
     </section>
-
   </main>
 
-  <!-- ============================================================
-       FOOTER
-  ============================================================ -->
   <footer role="contentinfo">
     <div class="container">
       <p>
@@ -1606,71 +1053,82 @@
     </div>
   </footer>
 
-  <!-- Back to top -->
   <button id="back-top" aria-label="Back to top">
     <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
   </button>
-
-  <!-- Toast notification -->
   <div id="toast" class="toast" role="alert" aria-live="polite"></div>
 
-  <!-- ============================================================
-       JAVASCRIPT
-  ============================================================ -->
   <script>
-    /* ============================================================
-       1. NAVBAR — hide on scroll down, show on scroll up
-    ============================================================ */
+    /* 1. PARTICLE CANVAS — Animated background for hero */
+    (function () {
+      const canvas = document.getElementById('hero-canvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+      let particles = [], animationId = null;
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      function resize() { canvas.width = window.innerWidth; canvas.height = window.innerHeight; }
+      resize(); window.addEventListener('resize', resize, { passive: true });
+      class Particle {
+        constructor() { this.reset(); }
+        reset() {
+          this.x = Math.random() * canvas.width; this.y = Math.random() * canvas.height;
+          this.size = Math.random() * 2 + 0.5;
+          this.speedX = (Math.random() - 0.5) * 0.3; this.speedY = (Math.random() - 0.5) * 0.3;
+          this.opacity = Math.random() * 0.3 + 0.1;
+        }
+        update() {
+          this.x += this.speedX; this.y += this.speedY;
+          if (this.x < 0 || this.x > canvas.width || this.y < 0 || this.y > canvas.height) this.reset();
+        }
+        draw() {
+          ctx.beginPath(); ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(127, 168, 212, ${this.opacity})`; ctx.fill();
+        }
+      }
+      for (let i = 0; i < 25; i++) particles.push(new Particle());
+      function animate() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        particles.forEach(p => { p.update(); p.draw(); });
+        animationId = requestAnimationFrame(animate);
+      }
+      animate();
+      document.addEventListener('visibilitychange', () => {
+        if (document.hidden && animationId) cancelAnimationFrame(animationId); else animate();
+      });
+    })();
+
+    /* 2. NAVBAR — Hide on scroll down, show on scroll up */
     (function () {
       const navbar = document.getElementById('navbar');
-      let lastY = window.scrollY;
-
-      window.addEventListener('scroll', () => {
+      let lastY = window.scrollY, ticking = false;
+      function updateNavbar() {
         const currentY = window.scrollY;
-        if (currentY > lastY && currentY > 80) {
-          navbar.classList.add('hidden');
-        } else {
-          navbar.classList.remove('hidden');
-        }
-        lastY = currentY;
-      }, { passive: true });
+        if (currentY > lastY && currentY > 80) navbar.classList.add('hidden');
+        else navbar.classList.remove('hidden');
+        lastY = currentY; ticking = false;
+      }
+      window.addEventListener('scroll', () => { if (!ticking) { requestAnimationFrame(updateNavbar); ticking = true; } }, { passive: true });
     })();
 
-    /* ============================================================
-       2. HAMBURGER MOBILE MENU
-    ============================================================ */
+    /* 3. HAMBURGER MOBILE MENU */
     (function () {
-      const btn   = document.getElementById('hamburger');
-      const menu  = document.getElementById('mobile-menu');
+      const btn = document.getElementById('hamburger'), menu = document.getElementById('mobile-menu');
+      if (!btn || !menu) return;
       const links = menu.querySelectorAll('.mobile-link');
-
       function toggleMenu(open) {
-        btn.classList.toggle('open', open);
-        menu.classList.toggle('open', open);
-        menu.setAttribute('aria-hidden', String(!open));
-        btn.setAttribute('aria-expanded', String(open));
+        btn.classList.toggle('open', open); menu.classList.toggle('open', open);
+        menu.setAttribute('aria-hidden', String(!open)); btn.setAttribute('aria-expanded', String(open));
         document.body.style.overflow = open ? 'hidden' : '';
       }
-
       btn.addEventListener('click', () => toggleMenu(!menu.classList.contains('open')));
-
-      links.forEach(link => {
-        link.addEventListener('click', () => toggleMenu(false));
-      });
-
-      // Close on Escape key
-      document.addEventListener('keydown', e => {
-        if (e.key === 'Escape' && menu.classList.contains('open')) toggleMenu(false);
-      });
+      links.forEach(link => link.addEventListener('click', () => toggleMenu(false)));
+      document.addEventListener('keydown', e => { if (e.key === 'Escape' && menu.classList.contains('open')) toggleMenu(false); });
     })();
 
-    /* ============================================================
-       3. ACTIVE NAV LINK — scroll spy
-    ============================================================ */
+    /* 4. ACTIVE NAV LINK — Scroll spy */
     (function () {
-      const sections = document.querySelectorAll('section[id]');
-      const navLinks = document.querySelectorAll('.nav-links a');
-
+      const sections = document.querySelectorAll('section[id]'), navLinks = document.querySelectorAll('.nav-links a');
+      if (!sections.length || !navLinks.length) return;
       const observer = new IntersectionObserver(entries => {
         entries.forEach(entry => {
           if (entry.isIntersecting) {
@@ -1679,115 +1137,73 @@
             if (active) active.classList.add('active');
           }
         });
-      }, { threshold: 0.4 });
-
+      }, { threshold: 0.4, rootMargin: '-80px 0px -40% 0px' });
       sections.forEach(s => observer.observe(s));
     })();
 
-    /* ============================================================
-       4. TYPED TEXT EFFECT — hero roles
-    ============================================================ */
+    /* 5. TYPED TEXT EFFECT */
     (function () {
-      const roles   = ['SSO Architect', 'MFA Specialist', 'PingFederate Expert', 'CIAM Consultant', 'Zero Trust Advocate'];
-      const target  = document.getElementById('typed-text');
-      let roleIdx   = 0;
-      let charIdx   = 0;
-      let deleting  = false;
-
-      // Respect reduced-motion preference
-      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-        target.textContent = roles[0];
-        return;
-      }
-
+      const roles = ['SSO Architect', 'MFA Specialist', 'PingFederate Expert', 'CIAM Consultant', 'Zero Trust Advocate'];
+      const target = document.getElementById('typed-text');
+      if (!target) return;
+      let roleIdx = 0, charIdx = 0, deleting = false;
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { target.textContent = roles[0]; return; }
       function tick() {
         const current = roles[roleIdx];
         if (!deleting) {
           target.textContent = current.slice(0, ++charIdx);
-          if (charIdx === current.length) {
-            deleting = true;
-            setTimeout(tick, 1800);
-            return;
-          }
+          if (charIdx === current.length) { deleting = true; setTimeout(tick, 1800); return; }
         } else {
           target.textContent = current.slice(0, --charIdx);
-          if (charIdx === 0) {
-            deleting = false;
-            roleIdx  = (roleIdx + 1) % roles.length;
-          }
+          if (charIdx === 0) { deleting = false; roleIdx = (roleIdx + 1) % roles.length; }
         }
         setTimeout(tick, deleting ? 60 : 100);
       }
       tick();
     })();
 
-    /* ============================================================
-       5. SCROLL-REVEAL — Intersection Observer
-    ============================================================ */
+    /* 6. SCROLL-REVEAL */
     (function () {
       if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-        document.querySelectorAll('.reveal').forEach(el => el.classList.add('visible'));
-        return;
+        document.querySelectorAll('.reveal').forEach(el => el.classList.add('visible')); return;
       }
-
       const observer = new IntersectionObserver(entries => {
-        entries.forEach((entry, i) => {
+        entries.forEach(entry => {
           if (entry.isIntersecting) {
-            // Stagger siblings
-            setTimeout(() => entry.target.classList.add('visible'), i * 80);
+            const delay = Array.from(entry.target.parentElement.children).indexOf(entry.target) * 100;
+            setTimeout(() => entry.target.classList.add('visible'), delay);
             observer.unobserve(entry.target);
           }
         });
-      }, { threshold: 0.1 });
-
+      }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
       document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
     })();
 
-    /* ============================================================
-       6. BACK TO TOP BUTTON
-    ============================================================ */
+    /* 7. BACK TO TOP */
     (function () {
       const btn = document.getElementById('back-top');
-      window.addEventListener('scroll', () => {
-        btn.classList.toggle('visible', window.scrollY > 400);
-      }, { passive: true });
+      if (!btn) return;
+      window.addEventListener('scroll', () => { btn.classList.toggle('visible', window.scrollY > 400); }, { passive: true });
       btn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
     })();
 
-    /* ============================================================
-       7. CONTACT FORM — toast on submit
-    ============================================================ */
+    /* 8. CONTACT FORM */
     (function () {
-      const form  = document.getElementById('contact-form');
-      const toast = document.getElementById('toast');
-
-      function showToast(msg) {
-        toast.textContent = msg;
-        toast.classList.add('show');
-        setTimeout(() => toast.classList.remove('show'), 4000);
-      }
-
+      const form = document.getElementById('contact-form'), toast = document.getElementById('toast');
+      if (!form || !toast) return;
+      function showToast(msg) { toast.textContent = msg; toast.classList.add('show'); setTimeout(() => toast.classList.remove('show'), 4000); }
       form.addEventListener('submit', e => {
         e.preventDefault();
-        // Basic validation
-        const name    = form.name.value.trim();
-        const email   = form.email.value.trim();
-        const message = form.message.value.trim();
-        if (!name || !email || !message) {
-          showToast('Please fill in all required fields.');
-          return;
-        }
-        // Simulate success (wire up to a backend / EmailJS / Formspree as needed)
-        showToast('✓ Message sent! I\'ll get back to you soon.');
-        form.reset();
+        const name = form.name.value.trim(), email = form.email.value.trim(), message = form.message.value.trim();
+        if (!name || !email || !message) { showToast('Please fill in all required fields.'); return; }
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { showToast('Please enter a valid email address.'); return; }
+        showToast("✓ Message sent! I'll get back to you soon."); form.reset();
       });
     })();
 
-    /* ============================================================
-       8. FOOTER YEAR
-    ============================================================ */
-    document.getElementById('year').textContent = new Date().getFullYear();
+    /* 9. FOOTER YEAR */
+    const yearEl = document.getElementById('year');
+    if (yearEl) yearEl.textContent = new Date().getFullYear();
   </script>
-
 </body>
 </html>
